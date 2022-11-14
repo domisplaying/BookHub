@@ -4,7 +4,7 @@
 <html>
 <head>
 <meta charset="ISO-8859-1">
-<title>Insert Mr Bong here</title>
+<title>Navbar here</title>
 </head>
 <body>
 	<h1>BookHub</h1>
