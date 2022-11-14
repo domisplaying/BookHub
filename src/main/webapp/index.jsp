@@ -4,7 +4,7 @@
 <html>
 <head>
 <meta charset="ISO-8859-1">
-<title>Insert Mr Bong here</title>
+<title>Website</title>
 </head>
 <body>
 	<h1>BookHub!!!1</h1>
