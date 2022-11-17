@@ -4,9 +4,14 @@
 <html>
 <head>
 <meta charset="ISO-8859-1">
-<title>Insert Mr Bong here</title>
+<title>BookHub</title>
 </head>
 <body>
-	<h1>BookHub</h1>
+	<a href="pages/login.jsp">Login</a>
+	<a href="pages/sell_books.jsp">Sell Books</a>
+	<a href="pages/reviews.jsp">Reviews</a>
+	<a href="pages/all_books.jsp">All Books</a>
 </body>
+<%
+%>
 </html>
