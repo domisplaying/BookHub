@@ -1,12 +1,32 @@
 <%@ page language="java" contentType="text/html; charset=ISO-8859-1"
-    pageEncoding="ISO-8859-1"%>
+	pageEncoding="ISO-8859-1"%>
 <!DOCTYPE html>
 <html>
 <head>
 <meta charset="ISO-8859-1">
-<title>Insert title here</title>
+<title>Bookhub</title>
+<link rel="stylesheet" href="../css/bootstrap.css"></link>
 </head>
 <body>
-	<h1>Login</h1>
+	<nav
+		class="navbar navbar-expand-lg navbar-dark bg-dark">
+		<a class="navbar-brand" href="../index.jsp">BookHub</a>
+		<button class="navbar-toggler" type="button" data-toggle="collapse"
+			data-target="#navbarNav" aria-controls="navbarNav"
+			aria-expanded="false" aria-label="Toggle navigation">
+			<span class="navbar-toggler-icon"></span>
+		</button>
+		<div class="collapse navbar-collapse" id="navbarNav">
+			<ul class="navbar-nav">
+				<li class="nav-item"><a class="nav-link"
+					href="all_books.jsp">All Books </a></li>
+				<li class="nav-item"><a class="nav-link"
+					href="reviews.jsp">Reviews</a></li>
+				<li class="nav-item"><a class="nav-link"
+					href="sell_books.jsp">Sell Books</a></li>
+				<li class="nav-item active"><a class="nav-link disabled" href="login.jsp">Login</a></li>
+			</ul>
+		</div>
+	</nav>
 </body>
 </html>
