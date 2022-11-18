@@ -1,0 +1,37 @@
+.homeScreen{
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+.container-fluid .title {
+    font-size: 35px;
+    font-weight: 500;
+    margin-bottom: 100px;                                    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.logo {
+	font-size: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+	height: 300px;
+	width: 500px;
+	border: 2px solid black;
+	margin-bottom: 100px;  
+}
+.items {
+	font-size: 25px;
+	padding: 10px;
+	height: 60px;
+	width: 160px;
+	border: 2px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.version {
+	font-size: 25px;
+	margin-top: 100px; 
+}
