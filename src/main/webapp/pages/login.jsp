@@ -6,11 +6,11 @@
 <meta charset="ISO-8859-1">
 <title>BookHub</title>
 <link rel="stylesheet" href="../css/bootstrap.css"></link>
-<link rel="stylesheet" href="../css/BookHub/login.css"></link>
+<link rel="stylesheet" href="../css/BookHub/account.css"></link>
 </head>
 <body>
 	<%@include file="navbar.jsp"%>
-	<div class="container-fluid loginScreen">
+	<div class="container-fluid accountScreen">
 		<div class="title">Login</div>
 		<form>
 			<div class="form-group">
