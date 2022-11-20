@@ -4,10 +4,28 @@
 <html>
 <head>
 <meta charset="ISO-8859-1">
-<title>Bookhub</title>
+<title>BookHub</title>
 <link rel="stylesheet" href="../css/bootstrap.css"></link>
+<link rel="stylesheet" href="../css/BookHub/login.css"></link>
 </head>
 <body>
-	<%@include file="navbar.jsp" %>
+	<%@include file="navbar.jsp"%>
+	<div class="container-fluid loginScreen">
+		<div class="title">Login</div>
+		<form>
+			<div class="form-group">
+				<label for="loginUsername">Username:</label> <input
+					type="text" id="loginUsername" size="50"
+					 placeholder="Username">
+			</div><br>
+			<div class="form-group">
+				<label for="loginPassword">Password:</label> <input
+					type="password" id="loginPassword" size="51"
+					placeholder="Password">
+			</div><br>
+			<button type="submit" class="btn btn-primary">Login</button>
+		</form><br>
+		<a href="sign_up.jsp">Don't have an account? Sign up now</a>	
+	</div>
 </body>
 </html>
