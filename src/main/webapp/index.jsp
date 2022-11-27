@@ -80,6 +80,9 @@
 			<div class="container-fluid items">
 				<a href="pages/sell_books.jsp">Sell Books</a>	
 			</div>
+			<div class="container-fluid items">
+				<a href="pages/user_management.jsp">Admin Dashboard</a>	
+			</div>
 		</div>
 		<div class="container-fluid version">Version 1.1</div>
 	</div>
