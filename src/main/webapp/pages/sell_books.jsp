@@ -19,5 +19,7 @@
     <a href="#" class="btn btn-primary">Checkout</a>
   </div>
 </div>
+
+
 </body>
 </html>
