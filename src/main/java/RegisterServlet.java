@@ -52,8 +52,8 @@ public class RegisterServlet extends HttpServlet {
 				PreparedStatement ps = con.prepareStatement("insert into user_details values(?,?,?)");
 				
 				ps.setString(1, n);
-				ps.setString(2, p);
-				ps.setString(3, e);
+				ps.setString(2, e);
+				ps.setString(3, p);
 				
 				int i = ps.executeUpdate();
 				
