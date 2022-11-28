@@ -14,7 +14,7 @@
 	<%@include file="navbar.jsp" %>
 	<h1>Categories</h1>
 <div class="w3-container w3-black w3-padding-64 w3-xxlarge" id="categories">
-  <div class="w3-content">
+  <div id="Category" class="w3-content">
   
     
     <div class="w3-row w3-center w3-border w3-border-dark-grey">
@@ -27,11 +27,11 @@
     </div>
     
     <div id="Action" class="w3-container categories w3-padding-32 w3-white">
-      <h1><b>Book 1</b> <span class="w3-right w3-tag w3-dark-grey w3-round">$12.50</span></h1>
+      <h1><b>Game of thrones Book 1</b> <span class="w3-right w3-tag w3-dark-grey w3-round">$12.50</span></h1>
     </div>
     
     <div id="Children" class="w3-container categories w3-padding-32 w3-white">
-      <h1><b>Book 2</b> <span class="w3-right w3-tag w3-dark-grey w3-round">$13.50</span></h1>   
+      <h1><b>Diary of the wimpy kid</b> <span class="w3-right w3-tag w3-dark-grey w3-round">$13.50</span></h1>   
     </div>
     
   </div>

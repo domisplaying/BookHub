@@ -40,3 +40,16 @@
 
 .show {display: block;}
 .categories {display: none}
+
+.books .card{
+	border:var(--border);
+    padding:2rem;
+    text-align: center;
+    margin:2rem 0;
+}
+
+.books-wrapper{
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
