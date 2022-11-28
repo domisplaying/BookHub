@@ -60,7 +60,7 @@ public class RegisterServlet extends HttpServlet {
 				if (i > 0){
 					PrintWriter writer = response.getWriter();
 					writer.println("<h1>" + "You have successfully registered an account!" +
-					"</h1>" + "<br> <a href='pages/login.jsp'>Click here to login</a>");
+					"</h1>" + "<br> <a href='login.jsp'>Click here to login</a>");
 					writer.close();
 					}
 				}

@@ -11,7 +11,7 @@
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
 </head>
 <body>
-	<%@include file="pages/navbar.jsp" %>
+	<%@include file="navbar.jsp" %>
 	<div class="container-fluid homeScreen">
 		<div class="title">Welcome to BookHub!</div>
 		<section class="home" id="home">
@@ -19,7 +19,7 @@
 		<div class="content">
             <h3>up to 75% off</h3>
             <p>Get the latest books at the best price!</p>
-            <a href="pages/all_books.jsp" class="btn">shop now</a>
+            <a href="all_books.jsp" class="btn">shop now</a>
         </div>
 
         <div class="swiper books-slider">

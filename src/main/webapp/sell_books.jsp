@@ -5,7 +5,7 @@
 <head>
 <meta charset="ISO-8859-1">
 <title>Insert title here</title>
-<link rel="stylesheet" href="../css/bootstrap.css"></link>
+<link rel="stylesheet" href="css/bootstrap.css"></link>
 </head>
 <body>
 <%@include file="navbar.jsp" %>

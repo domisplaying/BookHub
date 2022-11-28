@@ -5,9 +5,9 @@
 <head>
 <meta charset="ISO-8859-1">
 <title>Books</title>
-<link rel="stylesheet" href="../css/bootstrap.css"></link>
-<link rel="stylesheet" href="../css/BookHub/all_books.css"></link>
-<link rel="stylesheet" href="../css/BookHub/filter.css"></link>
+<link rel="stylesheet" href="css/bootstrap.css"></link>
+<link rel="stylesheet" href="css/BookHub/all_books.css"></link>
+<link rel="stylesheet" href="css/BookHub/filter.css"></link>
 <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Amatic+SC">
 </head>
@@ -15,7 +15,7 @@
 	<%@include file="navbar.jsp" %>
 	<h1>All books</h1>
 	<div class="c">
-<a href="../pages/checkout.jsp">proceed to checkout</a>
+<a href="checkout.jsp">proceed to checkout</a>
 </div>
 	
 	<input type="text" id="myInput" onkeyup="searchFunction()" placeholder="Search for Books" title="Type in a book">
@@ -26,15 +26,6 @@
   <li><a href="#">Book 3</a></li>
 </ul>
 
-	<div class="dropdown" style="text-align: center">
-  <button onclick="myFunction()" class="dropbtn">Categories</button>
-  <div id="myDropdown" class="dropdown-content">
-    <a href="#action">Action</a>
-    <a href="#fantasy">Fantasy</a>
-    <a href="#children">Children</a>
-    <a href="#sci-fi">Sci-Fi</a>
-  </div>
-</div>
 
 <script>
 function searchFunction() {
@@ -55,11 +46,12 @@ function searchFunction() {
 }
 /* When the user clicks on the button,
 toggle between hiding and showing the dropdown content */
-function myFunction() {
+
+/*function myFunction() {
   document.getElementById("myDropdown").classList.toggle("show");
 }
 
-function filterFunction() {
+ function filterFunction() {
   var input, filter, ul, li, a, i;
   filter = input.value.toUpperCase();
   div = document.getElementById("myDropdown");
@@ -72,12 +64,14 @@ function filterFunction() {
       a[i].style.display = "none";
     }
   }
-}
+}*/
 </script>
 
-<div class="book-wrapper" style="text-align: center">
+<div class="book-wrapper" style="text-align: center;display: flex;">
 
-    <div class="card" style="width: 13rem;">
+
+
+    <div class="card" style="width: 13rem;padding-right: 10px;">
     <h5 class="card-title"><b>A Game of Thrones: Book 1</b></h5>
 <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTx7GVgbwgyw_ZT48e__QKg0cXi7bpfjiCbVnDf4kkamj27DaJ0ehg7VF_FBc7B7CHBwVyTFrrDmZwpCdzwKanKZWmlEFc68XipRSxvtdPbFoG2j456PQ03Zg&usqp=CAc" alt="...">
 	    <div class="card-body">
@@ -107,6 +101,7 @@ function filterFunction() {
 	</div>
 	
 	</div>
+
 	
 
 </body>

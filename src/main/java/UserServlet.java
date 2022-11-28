@@ -88,12 +88,10 @@ public class UserServlet extends HttpServlet {
 		try (Connection connection = getConnection(); PreparedStatement preparedStatement = connection.prepareStatement(SELECT_ALL_USERS);) {
 			ResultSet rs = preparedStatement.executeQuery();
 			while (rs.next()) {
-				System.out.println(rs);
 				String name = rs.getString("username");
 				String password = rs.getString("password");
 				String email = rs.getString("email");
 				users.add(new User(name, password, email));
-				System.out.println("Where are u " + users);
 			}
 		}
 		catch (SQLException e) {
@@ -101,7 +99,7 @@ public class UserServlet extends HttpServlet {
 		}
 		
 		request.setAttribute("listUsers", users);
-		request.getRequestDispatcher("/pages/user_management.jsp").forward(request, response);
+		request.getRequestDispatcher("user_management.jsp").forward(request, response);
 	}
 
 	/**
