@@ -32,7 +32,9 @@
     
     <div id="Children" class="w3-container categories w3-padding-32 w3-white">
       <h1><b>Diary of the wimpy kid</b> <span class="w3-right w3-tag w3-dark-grey w3-round">$13.50</span></h1>   
+      <h1><b>Deez Big Nuts</b> <span class="w3-right w3-tag w3-dark-grey w3-round">$23.45</span></h1>   
     </div>
+
     
   </div>
 </div>

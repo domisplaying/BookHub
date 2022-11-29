@@ -28,7 +28,7 @@
                 <a href="#" class="swiper-slide"><img src="https://m.media-amazon.com/images/I/51VC+Vru96L._SX320_BO1,204,203,200_.jpg" alt=""></a>
                 <a href="#" class="swiper-slide"><img src="https://m.media-amazon.com/images/I/41mBCtaJ1XL._SY344_BO1,204,203,200_QL70_ML2_.jpg" alt=""></a>
                 <a href="#" class="swiper-slide"><img src="https://m.media-amazon.com/images/I/51Zu0ZwT0jL._SY344_BO1,204,203,200_QL70_ML2_.jpg" alt=""></a>
-                <a href="#" class="swiper-slide"><img src="https://m.media-amazon.com/images/I/41krfxDurQL._SY498_BO1,204,203,200_.jpg" alt=""></a>
+                <a href="all_books.jsp" class="swiper-slide"><img src="https://m.media-amazon.com/images/I/41krfxDurQL._SY498_BO1,204,203,200_.jpg" alt=""></a>
                 <a href="#" class="swiper-slide"><img src="https://m.media-amazon.com/images/I/414upnPMJ5L._SY344_BO1,204,203,200_QL70_ML2_.jpg" alt=""></a>
             </div>
             <br>

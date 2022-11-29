@@ -78,6 +78,8 @@ toggle between hiding and showing the dropdown content */
 	<p class="card-text">Action.</p>
 	<p class="card-text">Summers span decades. Winter can last a lifetime. And the struggle for the Iron Throne has begun....</p>
 	 <p>$12.47</p>
+	 <a href="#" class="btn btn-primary">View</a>
+	 <a href="#" class="btn btn-primary">Add to Cart</a>
     </div>	
     </div>
 
@@ -88,17 +90,22 @@ toggle between hiding and showing the dropdown content */
     <p class="card-text">Children.</p>
     <p class="card-text">It's a new school year, and Greg Heffley finds himself thrust into middle school, where ...</p>
     <p class="card-text">$16</p>
+    <a href="#" class="btn btn-primary">View</a>
+	 <a href="#" class="btn btn-primary">Add to Cart</a>
     </div>
     </div>
     
     <div class="card" style="width: 13rem;">
-	<h5 class="card-title"><b>Book 3</b></h5>
-	<img src="https://m.media-amazon.com/images/I/51+ny7zH1-L._AC_SY580_.jpg" class="card-img-top" alt="...">
+	<h5 class="card-title"><b>Dee's Big Nuts</b></h5>
+	<img src="https://m.media-amazon.com/images/I/41krfxDurQL._SY498_BO1,204,203,200_.jpg" alt="...">
 	      <div class="card-body">
-	<span class="w3-tag w3-grey w3-round">Sci-Fi</span> <span class="w3-right w3-tag w3-dark-grey w3-round">$14.50</span>
-	 <span class="w3-right w3-tag w3-dark-grey w3-round">Book 3 description...</span>
-	</div>
-	</div>
+	<p class="card-text">Children.</p>
+    <p class="card-text">Sit back and enjoy this children's book parody about a squirrel named Dee and his friends love for his big nuts.</p>
+    <p class="card-text">$23.45</p>
+    <a href="#" class="btn btn-primary">View</a>
+	 <a href="#" class="btn btn-primary">Add to Cart</a>
+    </div>
+    </div>
 	
 	</div>
 
