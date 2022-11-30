@@ -92,7 +92,7 @@
                 <h3>Isack</h3>
                 <p>I love this book highly recommended 10/10 changed my life after reading. I cant believe what it has taught me and i will carry it to my grave</p>
                 <div class="stars">
-                    <i class="fas fa-star"></i>sd
+                    <i class="fas fa-star"></i>
                     <i class="fas fa-star"></i>
                     <i class="fas fa-star"></i>
                     <i class="fas fa-star"></i>
