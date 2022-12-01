@@ -27,10 +27,10 @@ public class UserServlet extends HttpServlet {
 
 	private static final String INSERT_USERS = "INSERT INTO user_details" + " (name, password, email) VALUES "
 			+ " (?, ?, ?);";
-	private static final String SELECT_USER_BY_ID = "select name,password,email from user_details where username =?";
+	private static final String SELECT_USER_BY_ID = "select username, password, email from user_details where username = ?";
 	private static final String SELECT_ALL_USERS = "select * from user_details";
 	private static final String DELETE_USERS_SQL = "delete from user_details where name = ?;";
-	private static final String UPDATE_USERS_SQL = "update user_details set name = ?,password= ?, email =? where username = ?;";
+	private static final String UPDATE_USERS_SQL = "update user_details set username = ?,password= ?, email =? where username = ?;";
 
 	protected Connection getConnection() {
 		Connection connection = null;
@@ -38,8 +38,10 @@ public class UserServlet extends HttpServlet {
 			Class.forName("com.mysql.jdbc.Driver");
 			connection = DriverManager.getConnection(jdbcURL, jdbcUsername, jdbcPassword);
 		} catch (SQLException e) {
+			System.out.println("Problem with connecting!");
 			e.printStackTrace();
 		} catch (ClassNotFoundException e) {
+			System.out.println("Problem with connecting!");
 			e.printStackTrace();
 		}
 		return connection;
@@ -61,17 +63,16 @@ public class UserServlet extends HttpServlet {
 			throws ServletException, IOException {
 
 		String action = request.getServletPath();
+		System.out.println(action);
 		try {
 			switch (action) {
-			case "/insert":
+			case "/UserServlet/edit":
+				showEditForm(request, response);
 				break;
-			case "/delete":
+			case "/UserServlet/update":
+				updateUser(request, response);
 				break;
-			case "/edit":
-				break;
-			case "/update":
-				break;
-			default:
+			case "/UserServlet/dashboard":
 				listUsers(request, response);
 				break;
 			}
@@ -95,11 +96,50 @@ public class UserServlet extends HttpServlet {
 			}
 		}
 		catch (SQLException e) {
+			System.out.println("Problem with listUsers method!");
 			System.out.println(e.getMessage());
 		}
 		
 		request.setAttribute("listUsers", users);
-		request.getRequestDispatcher("user_management.jsp").forward(request, response);
+		request.getRequestDispatcher("/user_management.jsp").forward(request, response);
+	}
+	
+	private void showEditForm(HttpServletRequest request, HttpServletResponse response) throws SQLException, ServletException, IOException {
+		String name = request.getParameter("name");
+		User existingUser = new User("", "", "");
+		try (Connection connection = getConnection(); PreparedStatement preparedStatement = connection.prepareStatement(SELECT_USER_BY_ID);) {
+			preparedStatement.setString(1, name);
+			ResultSet rs = preparedStatement.executeQuery();
+			while (rs.next()) {
+				name = rs.getString("username");
+				String password = rs.getString("password");
+				String email = rs.getString("email");
+				existingUser = new User(name, password, email);
+			}
+		}
+		catch (SQLException e) {
+			System.out.println(e.getMessage());
+		}
+		request.setAttribute("user", existingUser);
+		request.getRequestDispatcher("/userEdit.jsp").forward(request, response);
+	}
+	
+	private void updateUser(HttpServletRequest request, HttpServletResponse response) throws SQLException, IOException {
+		String oriName = request.getParameter("oriName");
+		String name = request.getParameter("adminUpdateName");
+		String password = request.getParameter("adminUpdatePassword");
+		String email = request.getParameter("adminUpdateEmail");
+		
+		try (Connection connection = getConnection(); PreparedStatement statement = connection.prepareStatement(UPDATE_USERS_SQL)) {
+			statement.setString(1, name);
+			statement.setString(2, password);
+			statement.setString(3, email);
+			statement.setString(4, oriName);
+			
+			int i = statement.executeUpdate();
+			
+			response.sendRedirect("http://localhost:8090/BookHub/UserServlet/dashboard");
+		}
 	}
 
 	/**
