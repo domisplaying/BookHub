@@ -10,11 +10,11 @@
 				<li class="nav-item"><a class="nav-link" href="all_books.jsp">All
 						Books </a></li>
 						<li class="nav-item"><a class="nav-link" href="categories.jsp">Categories</a></li>
-				<li class="nav-item"><a class="nav-link" href="reviews.jsp">Reviews</a></li>
+				<li class="nav-item"><a class="nav-link" href="reviews_main.jsp">Reviews</a></li>
 				<li class="nav-item"><a class="nav-link" href="sell_books.jsp">Sell
 						Books</a></li>
 				<li class="nav-item"><a class="nav-link" href="login.jsp">Login</a></li>
-				<li class="nav-item"><a class="nav-link" href="UserServlet">Admin Dashboard</a></li>
+				<li class="nav-item"><a class="nav-link" href="UserServlet/dashboard">Admin Dashboard</a></li>
 			</ul>
 		</div>
 	</nav>
