@@ -12,11 +12,12 @@
 </head>
 <body>
 	<%@include file="navbar.jsp" %>
-	<div class="row">
+	
 		<h1 class="header">Reviews</h1>
-		
-		<a href="create_review.jsp" class="btn">Create Review</a>
+	<div class="c">
+		<a href="create_review.jsp" class="btn btn-primary">Create Review</a>
 	</div>
+	<br>
 	<div class="book-wrapper" style="text-align: center;display: flex;">
 
 

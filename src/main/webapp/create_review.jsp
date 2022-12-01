@@ -14,13 +14,13 @@
 		<div class="title">Review a book:</div>
 		<form action="../ReviewServlet" method="post">
 			<div class="form-group">
-				<label for="reviewText">Review:</label> <input type="text"
-					id="Review_Txt" size="50" placeholder="Review" name="Reviewtxt">
+				<label for="bookName">Book Name:</label> <input type="text"
+					id="Book_Name" size="50" placeholder="Book Name" name="bookName">
 			</div>
 			<br>
 			<div class="form-group">
-				<label for="bookName">Book Name:</label> <input type="text"
-					id="Book_Name" size="50" placeholder="Book Name" name="bookName">
+				<label for="reviewText">Review:</label> <input type="text"
+					id="Review_Txt" size="50" placeholder="Review" name="Reviewtxt">
 			</div>
 			<br>
 			<p class="star-rating">
