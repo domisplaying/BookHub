@@ -6,7 +6,7 @@
 <meta charset="ISO-8859-1">
 <title>BookHub</title>
 <link rel="stylesheet" href="css/bootstrap.css"></link>
-<link rel="stylesheet" href="css/BookHub/createReview.css"></link>
+<link rel="stylesheet" type="text/css" href="css/BookHub/createReview.css"></link>
 </head>
 <body>
 	<%@include file="navbar.jsp"%>
