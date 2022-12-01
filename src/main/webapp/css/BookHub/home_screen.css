@@ -3,6 +3,10 @@
     align-items: center;
     padding: 30px;
 }
+@keyframes fade {
+  from {opacity: .4}
+  to {opacity: 1}
+}
 .container-fluid .title {
     font-size: 35px;
     font-weight: 500;
@@ -99,11 +103,6 @@
 .active, .dot:hover {
   background-color: #717171;
 }
-.home{
-    background: url(../image/banner-bg.jpg) no-repeat;
-    background-size: cover;
-    background-position: center;
-}
 
 .home .row{
     display:flex;
@@ -150,8 +149,4 @@
   animation-name: fade;
   animation-duration: 1.5s;
   animation-direction: forward;
-}
-@keyframes fade {
-  from {opacity: .4}
-  to {opacity: 1}
 }

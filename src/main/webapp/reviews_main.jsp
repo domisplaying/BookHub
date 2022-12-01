@@ -15,7 +15,7 @@
 	<div class="row">
 		<h1 class="header">Reviews</h1>
 		
-		<a href="all_books.jsp" class="btn">Create Review</a>
+		<a href="create_review.jsp" class="btn">Create Review</a>
 	</div>
 	<div class="book-wrapper" style="text-align: center;display: flex;">
 

@@ -12,14 +12,14 @@ import java.sql.PreparedStatement;
 /**
  * Servlet implementation class RegisterServlet
  */
-@WebServlet("/RegisterServlet")
-public class RegisterServlet extends HttpServlet {
+@WebServlet("/ReviewServlet")
+public class ReviewServlet extends HttpServlet {
 	private static final long serialVersionUID = 1L;
        
     /**
      * @see HttpServlet#HttpServlet()
      */
-    public RegisterServlet() {
+    public ReviewServlet() {
         super();
         // TODO Auto-generated constructor stub
     }
@@ -47,7 +47,7 @@ public class RegisterServlet extends HttpServlet {
 			try {
 				Class.forName("com.mysql.jdbc.Driver");
 				Connection con = DriverManager.getConnection(
-				"jdbc:mysql://localhost:3307/book_hub", "root", password.my_password);
+				"jdbc:mysql://localhost:3307/book_hub", "root", "");
 				
 				PreparedStatement ps = con.prepareStatement("insert into user_details values(?,?,?)");
 				
