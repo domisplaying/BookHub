@@ -15,7 +15,7 @@
 	<%@include file="navbar.jsp" %>
 	<h1>All books</h1>
 	<div class="c">
-<a href="checkout.jsp">proceed to checkout</a>
+<a href="checkout.jsp" class="btn btn-primary">proceed to checkout </a>
 </div>
 	
 	<input type="text" id="myInput" onkeyup="searchFunction()" placeholder="Search for Books" title="Type in a book">
@@ -66,6 +66,11 @@ toggle between hiding and showing the dropdown content */
   }
 }*/
 </script>
+<script>
+function addbook() {
+  alert("You have added this book to the cart!");
+}
+</script>
 
 <div class="book-wrapper" style="text-align: center;display: flex;">
 
@@ -79,19 +84,19 @@ toggle between hiding and showing the dropdown content */
 	<p class="card-text">Summers span decades. Winter can last a lifetime. And the struggle for the Iron Throne has begun....</p>
 	 <p>$12.47</p>
 	 <a href="#" class="btn btn-primary">View</a>
-	 <a href="#" class="btn btn-primary">Add to Cart</a>
+	 <a href="#" class="btn btn-primary" onclick="addbook()">Add to Cart</a>
     </div>	
     </div>
 
     <div class="card" style="width: 13rem;">
-	<h5 class="card-title"><b>Diary of the Wimpy kid</b></h5>
+	<h5 class="card-title" ><b>Diary of the Wimpy kid</b></h5>
 	<a href="#"><img src="https://m.media-amazon.com/images/I/51+ny7zH1-L._AC_SY580_.jpg" class="card-img-top" alt="..."></a>
 	    <div class="card-body">
     <p class="card-text">Children.</p>
     <p class="card-text">It's a new school year, and Greg Heffley finds himself thrust into middle school, where ...</p>
     <p class="card-text">$16</p>
     <a href="#" class="btn btn-primary">View</a>
-	 <a href="#" class="btn btn-primary">Add to Cart</a>
+	 <a href="#" class="btn btn-primary" onclick="addbook()">Add to Cart</a>
     </div>
     </div>
     
@@ -103,7 +108,7 @@ toggle between hiding and showing the dropdown content */
     <p class="card-text">Sit back and enjoy this children's book parody about a squirrel named Dee and his friends love for his big nuts.</p>
     <p class="card-text">$23.45</p>
     <a href="#" class="btn btn-primary">View</a>
-	 <a href="#" class="btn btn-primary">Add to Cart</a>
+	 <a href="#" class="btn btn-primary" onclick="addbook()">Add to Cart</a>
     </div>
     </div>
 	
