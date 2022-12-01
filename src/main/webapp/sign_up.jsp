@@ -5,8 +5,8 @@
 <head>
 <meta charset="ISO-8859-1">
 <title>BookHub</title>
-<link rel="stylesheet" href="css/bootstrap.css"></link>
-<link rel="stylesheet" href="css/BookHub/account.css"></link>
+<link rel="stylesheet"  href="css/bootstrap.css">
+<link rel="stylesheet" type="text/css" href="css/BookHub/account.css">
 </head>
 <body>
 	<%@include file="navbar.jsp"%>

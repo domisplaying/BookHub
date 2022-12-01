@@ -6,7 +6,7 @@
 <meta charset="ISO-8859-1">
 <title>Insert title here</title>
 <link rel="stylesheet" href="css/bootstrap.css"></link>
-<link rel="stylesheet" href="css/BookHub/filter.css"></link>
+<link rel="stylesheet" type="text/css" href="css/BookHub/filter.css"></link>
 <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Amatic+SC">
 </head>
