@@ -42,7 +42,6 @@ public class ReviewServlet extends HttpServlet {
 			
 			String n = request.getParameter("reviewText");
 			String p = request.getParameter("rating");
-			String e = request.getParameter("registerEmail");
 			
 			try {
 				Class.forName("com.mysql.jdbc.Driver");
@@ -52,7 +51,6 @@ public class ReviewServlet extends HttpServlet {
 				PreparedStatement ps = con.prepareStatement("insert into user_details values(?,?,?)");
 				
 				ps.setString(1, n);
-				ps.setString(2, e);
 				ps.setString(3, p);
 				
 				int i = ps.executeUpdate();

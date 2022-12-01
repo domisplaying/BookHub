@@ -18,7 +18,8 @@
 	<section class="reviews" id="reviews">
 
     <h1 class="heading"> <span>client's reviews</span> </h1>
-
+    <a href="all_books.jsp" class="btn btn-primary">Buy it now!</a>
+    <a href="create_review.jsp" class="btn btn-primary">Review this book!</a>
     <div class="swiper reviews-slider">
 
         <div class="swiper-wrapper">

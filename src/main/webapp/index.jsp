@@ -38,43 +38,135 @@
             <img src="https://i.kisscc0.com/20180813/pgq/kisscc0-table-shelf-m-083vt-wood-cartoon-shelf-5b724fcfb59fb4.5129577115342181917439.png" class="stand" alt="">
         	</div>
         </div>
-        </section>
+        	</section>
         
-        <section class="icons-container">
+	       <section class="icons-container">
+	
+			    <div class="icons">
+			        <i class="fas fa-shipping-fast"></i>
+			        <div class="content">
+			            <h3>free shipping</h3>
+			            <p>order over $50</p>
+			        </div>
+			    </div>
+			
+			    <div class="icons">
+			        <i class="fas fa-lock"></i>
+			        <div class="content">
+			            <h3>secure payment</h3>
+			            <p>100% secure payment</p>
+			        </div>
+			    </div>
+			
+			    <div class="icons">
+			        <i class="fas fa-redo-alt"></i>
+			        <div class="content">
+			            <h3>easy returns</h3>
+			            <p>10 day returns</p>
+			        </div>
+			    </div>
+			
+			    <div class="icons">
+			        <i class="fas fa-headset"></i>
+			        <div class="content">
+			            <h3>24/7 support</h3>
+			            <p>call us any time</p>
+			        </div>
+			    </div>
+		
+			</section>
+			<section class="reviews" id="reviews">
+			
+			    <h1 class="heading"> <span>client's reviews</span> </h1>
+			
+			    <div class="swiper reviews-slider">
+			
+			        <div class="swiper-wrapper">
+						<div class="swiper-slide box">
+			            <img src="https://i.pinimg.com/736x/f1/5f/e4/f15fe4ad332733a773d8803da24a5a42.jpg" alt="">
+			                <h3>Haharith</h3>
+			                <p>I love this book highly recommended 10/10 changed my life after reading. I cant believe what it has taught me and i will carry it to my grave</p>
+			                <div class="stars">
+			                    <i class="fas fa-star"></i>
+			                    <i class="fas fa-star"></i>
+			                    <i class="fas fa-star"></i>
+			                    <i class="fas fa-star"></i>
+			                    <i class="fas fa-star-half-alt"></i>
+			                </div>
+		                </div>
+			
+			            <div class="swiper-slide box">
+			                <img src="https://i.pinimg.com/originals/10/91/94/1091948c6b80b65b9eef8c163f0ae42a.jpg" alt="">
+			                <h3>Iman</h3>
+			                <p>I love this book highly recommended 10/10 changed my life after reading. I cant believe what it has taught me and i will carry it to my grave</p>
+			                <div class="stars">
+			                    <i class="fas fa-star"></i>
+			                    <i class="fas fa-star"></i>
+			                    <i class="fas fa-star"></i>
+			                    <i class="fas fa-star"></i>
+			                    <i class="fas fa-star-half-alt"></i>
+			                </div>
+			            </div>
+			
+			            <div class="swiper-slide box">
+			                <img src="http://pm1.narvii.com/7599/2d8af2018a89aecd4b4ba2fb3957fe1c1041a8b0r1-640-640v2_uhq.jpg" alt="">
+			                <h3>Dominic</h3>
+			                <p>I love this book highly recommended 10/10 changed my life after reading. I cant believe what it has taught me and i will carry it to my grave</p>
+			                <div class="stars">
+			                    <i class="fas fa-star"></i>
+			                    <i class="fas fa-star"></i>
+			                    <i class="fas fa-star"></i>
+			                    <i class="fas fa-star"></i>
+			                    <i class="fas fa-star-half-alt"></i>
+			                </div>
+			            </div>
+			            <div class="swiper-slide box">
+			                <img src="https://thypix.com/wp-content/uploads/2021/10/anime-avatar-profile-picture-thypix-73-700x700.jpg" alt="">
+			                <h3>Lil Dil</h3>
+			                <p>I love this book highly recommended 10/10 changed my life after reading. I cant believe what it has taught me and i will carry it to my grave</p>
+			                <div class="stars">
+			                    <i class="fas fa-star"></i>
+			                    <i class="fas fa-star"></i>
+			                    <i class="fas fa-star"></i>
+			                    <i class="fas fa-star"></i>
+			                    <i class="fas fa-star-half-alt"></i>
+			                </div>
+			            </div>
+			
+			            <div class="swiper-slide box">
+			                <img src="https://thypix.com/wp-content/uploads/2021/10/anime-avatar-profile-picture-thypix-91-700x700.jpg" alt="">
+			                <h3>Dan-yell</h3>
+			                <p>I love this book highly recommended 10/10 changed my life after reading. I cant believe what it has taught me and i will carry it to my grave</p>
+			                <div class="stars">
+			                    <i class="fas fa-star"></i>
+			                    <i class="fas fa-star"></i>
+			                    <i class="fas fa-star"></i>
+			                    <i class="fas fa-star"></i>
+			                    <i class="fas fa-star-half-alt"></i>
+			                </div>
+			            </div>
+			
+			            <div class="swiper-slide box">
+			                <img src="https://images.hitpaw.com/topics/video-tips/cute-anime-1.jpg" alt="">
+			                <h3>Isack</h3>
+			                <p>I love this book highly recommended 10/10 changed my life after reading. I cant believe what it has taught me and i will carry it to my grave</p>
+			                <div class="stars">
+			                    <i class="fas fa-star"></i>
+			                    <i class="fas fa-star"></i>
+			                    <i class="fas fa-star"></i>
+			                    <i class="fas fa-star"></i>
+			                    <i class="fas fa-star-half-alt"></i>
+			                </div>
+			            </div>
 
-    <div class="icons">
-        <i class="fas fa-shipping-fast"></i>
-        <div class="content">
-            <h3>free shipping</h3>
-            <p>order over $50</p>
-        </div>
-    </div>
-
-    <div class="icons">
-        <i class="fas fa-lock"></i>
-        <div class="content">
-            <h3>secure payment</h3>
-            <p>100% secure payment</p>
-        </div>
-    </div>
-
-    <div class="icons">
-        <i class="fas fa-redo-alt"></i>
-        <div class="content">
-            <h3>easy returns</h3>
-            <p>10 day returns</p>
-        </div>
-    </div>
-
-    <div class="icons">
-        <i class="fas fa-headset"></i>
-        <div class="content">
-            <h3>24/7 support</h3>
-            <p>call us any time</p>
-        </div>
-    </div>
-
-</section>
+			
+			        </div>
+			    </div>
+			    <div class="c">
+					<a href="reviews_main.jsp" class="btn btn-primary">View More Reviews</a>
+				</div>
+			    
+			</section>
 			<div class="container-fluid logo slideshow-container">
 			<div class="mySlides fade">
     			<div class="numbertext">1 / 3</div>
@@ -108,6 +200,7 @@
 		</div>
 		<div class="container-fluid version">Version 1.1</div>
 	</div>
+	
 	<script src="https://unpkg.com/swiper@7/swiper-bundle.min.js"></script>
 	<script>
 		let slideIndex = 1;
@@ -138,7 +231,9 @@
   		slides[slideIndex-1].className += " show";
   		
 	}
-		var swiper = new Swiper(".books-slider", {
+		var swiper = new Swiper(".reviews-slider", {
+			  spaceBetween: 10,
+			  grabCursor:true,
 			  loop:true,
 			  centeredSlides: true,
 			  autoplay: {
@@ -147,7 +242,28 @@
 			  },
 			  breakpoints: {
 			    0: {
+			      slidesPerView: 1,
+			    },
+			    768: {
+			      slidesPerView: 2,
+			    },
+			    1024: {
 			      slidesPerView: 3,
+			    },
+			  },
+			});
+		var swiper = new Swiper(".books-slider", {
+			  spaceBetween: 10,
+			  grabCursor:true,
+			  loop:true,
+			  centeredSlides: true,
+			  autoplay: {
+			    delay: 9500,
+			    disableOnInteraction: false,
+			  },
+			  breakpoints: {
+			    0: {
+			      slidesPerView: 1,
 			    },
 			    768: {
 			      slidesPerView: 2,
