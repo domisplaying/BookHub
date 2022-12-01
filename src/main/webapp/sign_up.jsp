@@ -12,7 +12,7 @@
 	<%@include file="navbar.jsp"%>
 	<div class="container-fluid accountScreen">
 		<div class="title">Sign Up</div>
-		<form action="../RegisterServlet" method="post">
+		<form action="RegisterServlet" method="post">
 			<div class="form-group">
 				<label for="registerUsername">Username:</label> <input type="text"
 					id="registerUsername" size="50" placeholder="Username" name="registerUsername">
