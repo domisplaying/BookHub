@@ -5,7 +5,7 @@
 <head>
 <meta charset="ISO-8859-1">
 <title>Reviews</title>
-<link rel="stylesheet" type="text/css" href="css/BookHub/reviews.css">
+<link rel="stylesheet" type="text/css" href="css/BookHub/reviews.css" />
 <link rel="stylesheet" href="css/bootstrap.css">
 <link rel="stylesheet" href="https://unpkg.com/swiper@7/swiper-bundle.min.css" />
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
