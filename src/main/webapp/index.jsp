@@ -5,15 +5,46 @@
 <head>
 <meta charset="ISO-8859-1">
 <title>BookHub</title>
-<link rel="stylesheet" href="css/bootstrap.css"></link>
-<link rel="stylesheet" href="css/BookHub/home_screen.css"></link>
-<link rel="stylesheet" href="https://unpkg.com/swiper@7/swiper-bundle.min.css" />
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+<link rel="stylesheet" href="css/BookHub/home_screen.css" >
+<link rel="stylesheet" href="css/bootstrap.css" >
+<link rel="stylesheet" href="https://unpkg.com/swiper@7/swiper-bundle.min.css" >
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" >
+<style>
+.icons-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr));
+    gap:1.5rem;
+}
+
+.icons-container .icons{
+    display: flex;
+    align-items: center;
+    gap:1.5rem;
+    padding:1rem 0;
+}
+
+.icons-container .icons i{
+    font-size: 3.5rem;
+    color:var(--green);
+}
+
+.icons-container .icons h3{
+    font-size: 2.2rem;
+    color:var(--black);
+    padding-bottom: .5rem;
+}
+
+.icons-container .icons p{
+    font-size: 1.4rem;
+    color:var(--light-color);
+}
+</style>
 </head>
 <body>
 	<%@include file="navbar.jsp" %>
 	<div class="container-fluid homeScreen">
 		<div class="title">Welcome to BookHub!</div>
+		
 		<section class="home" id="home">
 		<div class="row">
 		<div class="content">
@@ -37,6 +68,42 @@
         	</div>
         </div>
         </section>
+        
+        <section class="icons-container">
+
+    <div class="icons">
+        <i class="fas fa-shipping-fast"></i>
+        <div class="content">
+            <h3>free shipping</h3>
+            <p>order over $50</p>
+        </div>
+    </div>
+
+    <div class="icons">
+        <i class="fas fa-lock"></i>
+        <div class="content">
+            <h3>secure payment</h3>
+            <p>100% secure payment</p>
+        </div>
+    </div>
+
+    <div class="icons">
+        <i class="fas fa-redo-alt"></i>
+        <div class="content">
+            <h3>easy returns</h3>
+            <p>10 day returns</p>
+        </div>
+    </div>
+
+    <div class="icons">
+        <i class="fas fa-headset"></i>
+        <div class="content">
+            <h3>24/7 support</h3>
+            <p>call us any time</p>
+        </div>
+    </div>
+
+</section>
 			<div class="container-fluid logo slideshow-container">
 			<div class="mySlides fade">
     			<div class="numbertext">1 / 3</div>
