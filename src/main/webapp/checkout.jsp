@@ -12,7 +12,7 @@
 <div class="row">
   <div class="col-75">
     <div class="container">
-      <form action="/action_page.php">
+      <form>
 
         <div class="row">
           <div class="col-50">
@@ -25,18 +25,19 @@
             <input type="text" id="adr" name="address" placeholder="Write what country u live in">
             <label for="city"><i class="fa fa-institution"></i> Address</label>
             <input type="text" id="city" name="city" placeholder="Write the address">
-
-       
+<input type="checkbox" checked="checked" name="sameadr"> Shipping address same as billing
+        
+        <div><input type="reset" value="Reset " 
+                style="background-color: red; 
+                        color: white" /></div>
+  
           </div>
-
           <div class="col-50">
             <h3>Payment</h3>
             <label for="fname">Accepted Cards</label>
             <div class="icon-container">
-              <i class="fa fa-cc-visa" style="color:navy;"></i>
-              <i class="fa fa-cc-amex" style="color:blue;"></i>
-              <i class="fa fa-cc-mastercard" style="color:red;"></i>
-              <i class="fa fa-cc-discover" style="color:orange;"></i>
+              <img src="https://basyspro.com/wp-content/uploads/2017/02/Credit-Card-Logos.jpg" width="350" 
+     height="75">
             </div>
             <label for="cname">Name on Card</label>
             <input type="text" id="cname" name="cardname" placeholder="Full name on your card">
@@ -58,10 +59,14 @@
           </div>
 
         </div>
-        <label>
-          <input type="checkbox" checked="checked" name="sameadr"> Shipping address same as billing
-        </label>
-        <input type="submit" value="Continue to checkout" class="btn">
+       <div>
+       <a class="btn" href="#" onclick="myFunction()">Checkout</a>
+</div>
+<script>
+function myFunction() {
+  alert("You have purchased everything from the cart!");
+}
+</script>
       </form>
     </div>
   </div>
@@ -73,12 +78,9 @@
           <i class="fa fa-shopping-cart"></i>
         </span>
       </h4>
-      <p><a href="#">Product 1</a> <span class="price">$15</span></p>
-      <p><a href="#">Product 2</a> <span class="price">$5</span></p>
-      <p><a href="#">Product 3</a> <span class="price">$8.42</span></p>
-      <p><a href="#">Product 4</a> <span class="price">$42</span></p>
+      <p><a href="all_books.jsp">Product 1</a> <span class="price">$15</span></p>
       <hr>
-      <p>Total <span class="price" style="color:black"><b>$69.420</b></span></p>
+      <p>Total <span class="price" style="color:black"><b>$15</b></span></p>
     </div>
   </div>
 </div>
