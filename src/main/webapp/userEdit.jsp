@@ -12,26 +12,25 @@
 	crossorigin="anonymous">
 </head>
 <body>
-	<nav class="navbar navbar-expand-md navbar-light">
-		<div>
-			<a class="navbar-brand"> User Management Application </a>
-		</div>
-		<ul class="navbar-nav">
-			<li><a
-				href="<%=request.getContextPath()%>/UserServlet/dashboard"
-				class="nav-link">Back to Dashboard</a></li>
-		</ul>
-	</nav>
+	<%@include file="navbar.jsp"%>
 	<div class="container col-md-6">
+		<br>
+		<br>
 		<div class="card">
 			<div class="card-body">
 				<form action="update" method="post">
 					<h2>Edit ${user.name}</h2>
 					<fieldset class="form-group">
 						<input type="hidden" name="oriName" value="${user.name}" /> <label>Username:
-						</label> <input name="adminUpdateName" value="${user.name}" /> <label>Password:
-						</label> <input name="adminUpdatePassword" value="${user.password}" /> <label>Email:
-						</label> <input name="adminUpdateEmail" value="${user.email}" />
+						</label> <input name="adminUpdateName" value="${user.name}" /><br>
+					</fieldset>
+					<fieldset class="form-group">
+						<label>Password: </label> <input name="adminUpdatePassword"
+							value="${user.password}" />
+					</fieldset>
+					<fieldset class="form-group">
+						<label>Email: </label> <input name="adminUpdateEmail"
+							value="${user.email}" />
 					</fieldset>
 					<button type="submit" class="btn btn-success">Update</button>
 				</form>
