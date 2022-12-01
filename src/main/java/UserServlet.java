@@ -23,7 +23,7 @@ public class UserServlet extends HttpServlet {
 
 	private String jdbcURL = "jdbc:mysql://localhost:3306/book_hub";
 	private String jdbcUsername = "root";
-	private String jdbcPassword = password.my_password;
+	private String jdbcPassword = "";
 
 	private static final String INSERT_USERS = "INSERT INTO user_details" + " (name, password, email) VALUES "
 			+ " (?, ?, ?);";
