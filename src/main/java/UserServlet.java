@@ -89,7 +89,6 @@ public class UserServlet extends HttpServlet {
 		try (Connection connection = getConnection(); PreparedStatement preparedStatement = connection.prepareStatement(SELECT_ALL_USERS);) {
 			ResultSet rs = preparedStatement.executeQuery();
 			while (rs.next()) {
-				System.out.println("User " + rs);
 				String name = rs.getString("username");
 				String password = rs.getString("password");
 				String email = rs.getString("email");
@@ -121,8 +120,6 @@ public class UserServlet extends HttpServlet {
 		catch (SQLException e) {
 			System.out.println(e.getMessage());
 		}
-		System.out.println("User selected: " + existingUser);
-		System.out.println("User selected: " + existingUser.name);
 		request.setAttribute("user", existingUser);
 		request.getRequestDispatcher("/userEdit.jsp").forward(request, response);
 	}
