@@ -21,9 +21,9 @@ import javax.servlet.http.HttpServletResponse;
 public class UserServlet extends HttpServlet {
 	private static final long serialVersionUID = 1L;
 
-	private String jdbcURL = "jdbc:mysql://localhost:3306/book_hub";
+	private String jdbcURL = password.port_number;
 	private String jdbcUsername = "root";
-	private String jdbcPassword = "";
+	private String jdbcPassword = password.my_password;
 
 	private static final String INSERT_USERS = "INSERT INTO user_details" + " (name, password, email) VALUES "
 			+ " (?, ?, ?);";
