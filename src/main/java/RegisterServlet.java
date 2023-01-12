@@ -47,13 +47,13 @@ public class RegisterServlet extends HttpServlet {
 			try {
 				Class.forName("com.mysql.jdbc.Driver");
 				Connection con = DriverManager.getConnection(
-				password.port_number, "root",password.my_password);
+				password.port_number, "root", password.my_password);
 				
-				PreparedStatement ps = con.prepareStatement("insert into user_details values(?,?,?)");
+				PreparedStatement ps = con.prepareStatement("insert into users_details values(?,?,?)");
 				
 				ps.setString(1, n);
-				ps.setString(2, e);
-				ps.setString(3, p);
+				ps.setString(2, p);
+				ps.setString(3, e);
 				
 				int i = ps.executeUpdate();
 				
