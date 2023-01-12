@@ -13,6 +13,7 @@ import javax.servlet.annotation.WebServlet;
 import javax.servlet.http.HttpServlet;
 import javax.servlet.http.HttpServletRequest;
 import javax.servlet.http.HttpServletResponse;
+import javax.servlet.http.HttpSession;
 
 /**
  * Servlet implementation class UserServlet
@@ -21,16 +22,17 @@ import javax.servlet.http.HttpServletResponse;
 public class UserServlet extends HttpServlet {
 	private static final long serialVersionUID = 1L;
 
-	private String jdbcURL = "jdbc:mysql://localhost:3306/book_hub";
+	private String jdbcURL = password.port_number;
 	private String jdbcUsername = "root";
-	private String jdbcPassword = "";
+	private String jdbcPassword = password.my_password;
 
-	private static final String INSERT_USERS = "INSERT INTO user_details" + " (name, password, email) VALUES "
+	private static final String INSERT_USERS = "INSERT INTO users_details" + " (name, password, email) VALUES "
 			+ " (?, ?, ?);";
-	private static final String SELECT_USER_BY_ID = "select username, password, email from user_details where username = ?";
-	private static final String SELECT_ALL_USERS = "select * from user_details";
-	private static final String DELETE_USERS_SQL = "delete from user_details where name = ?;";
-	private static final String UPDATE_USERS_SQL = "update user_details set username = ?,password= ?, email =? where username = ?;";
+	private static final String SELECT_USER_BY_ID = "select username, password, email from users_details where username = ?";
+	private static final String SELECT_ALL_USERS = "select * from users_details";
+	private static final String SELECT_USER = "select * from users_details where username = ? and password = ?";
+	private static final String DELETE_USERS_SQL = "delete from users_details where name = ?;";
+	private static final String UPDATE_USERS_SQL = "update users_details set username = ?,password= ?, email =? where username = ?;";
 
 	protected Connection getConnection() {
 		Connection connection = null;
@@ -75,6 +77,11 @@ public class UserServlet extends HttpServlet {
 			case "/UserServlet/dashboard":
 				listUsers(request, response);
 				break;
+			
+			case "/UserServlet/login":
+				loginUser(request, response);
+				break;
+			
 			}
 		} catch (SQLException ex) {
 			throw new ServletException(ex);
@@ -141,6 +148,32 @@ public class UserServlet extends HttpServlet {
 			response.sendRedirect("http://localhost:8090/BookHub/UserServlet/dashboard");
 		}
 	}
+	
+	
+	private void loginUser(HttpServletRequest request, HttpServletResponse response) throws SQLException, IOException, ServletException {
+		String action = request.getServletPath();
+		System.out.println(action);
+		HttpSession session = request.getSession();
+		String username = request.getParameter("loginUsername");
+		String password = request.getParameter("loginpassword");
+		try (Connection connection = getConnection(); PreparedStatement preparedStatement = connection.prepareStatement(SELECT_USER);) {
+			preparedStatement.setString(1, username);
+			preparedStatement.setString(2, password);
+
+			ResultSet rs = preparedStatement.executeQuery();
+			while (rs.next()) {
+				session.setAttribute("User_id", username);
+			}
+			
+			response.sendRedirect("http://localhost:8090/BookHub/");
+		}
+		catch (SQLException e) {
+			System.out.println("Problem with loginUser method!");
+			System.out.println(e.getMessage());
+		}
+		
+	}
+	
 
 	/**
 	 * @see HttpServlet#doPost(HttpServletRequest request, HttpServletResponse

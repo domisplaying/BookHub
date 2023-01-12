@@ -12,18 +12,18 @@
 	<%@include file="navbar.jsp"%>
 	<div class="container-fluid accountScreen">
 		<div class="title">Login</div>
-		<form>
+		<form action="LoginServlet" method="post">
 			<div class="form-group">
 				<label for="loginUsername">Username:</label> <input
-					type="text" id="loginUsername" size="50"
+					type="text" id="loginUsername" size="50", name="loginUsername"
 					 placeholder="Username">
 			</div><br>
 			<div class="form-group">
 				<label for="loginPassword">Password:</label> <input
-					type="password" id="loginPassword" size="51"
+					type="password" id="loginPassword" size="51", name="loginPassword"
 					placeholder="Password">
 			</div><br>
-			<button type="submit" class="btn btn-primary">Login</button>
+			<button type="submit" class="btn btn-primary" value="Call Servlet">Login</button>
 		</form><br>
 		<a href="sign_up.jsp">Don't have an account? Sign up now</a>	
 	</div>
