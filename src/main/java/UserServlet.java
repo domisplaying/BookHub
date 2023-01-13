@@ -145,7 +145,7 @@ public class UserServlet extends HttpServlet {
 			
 			int i = statement.executeUpdate();
 			
-			response.sendRedirect("http://localhost:8090/BookHub/UserServlet/dashboard");
+			response.sendRedirect("http://localhost:8080/BookHub/UserServlet/dashboard");
 		}
 	}
 	
@@ -165,7 +165,7 @@ public class UserServlet extends HttpServlet {
 				session.setAttribute("User_id", username);
 			}
 			
-			response.sendRedirect("http://localhost:8090/BookHub/");
+			response.sendRedirect("http://localhost:8080/BookHub/");
 		}
 		catch (SQLException e) {
 			System.out.println("Problem with loginUser method!");
