@@ -10,7 +10,7 @@ import java.sql.DriverManager;
 import java.sql.PreparedStatement;
 
 /**
- * Servlet implementation class RegisterServlet
+ * Servlet implementation class ReviewServlet
  */
 @WebServlet("/ReviewServlet")
 public class ReviewServlet extends HttpServlet {
@@ -46,7 +46,7 @@ public class ReviewServlet extends HttpServlet {
 			try {
 				Class.forName("com.mysql.jdbc.Driver");
 				Connection con = DriverManager.getConnection(
-				"jdbc:mysql://localhost:3307/book_hub", "root", "");
+				password.port_number, "root", password.my_password);
 				
 				PreparedStatement ps = con.prepareStatement("insert into user_details values(?,?,?)");
 				
