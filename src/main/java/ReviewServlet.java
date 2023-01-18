@@ -10,7 +10,7 @@ import java.sql.DriverManager;
 import java.sql.PreparedStatement;
 
 /**
- * Servlet implementation class RegisterServlet
+ * Servlet implementation class ReviewServlet
  */
 @WebServlet("/ReviewServlet")
 public class ReviewServlet extends HttpServlet {

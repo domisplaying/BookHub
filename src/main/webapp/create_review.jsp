@@ -12,7 +12,7 @@
 	<%@include file="navbar.jsp"%>
 	<div class="container-fluid accountScreen">
 		<div class="title">Review a book:</div>
-		<form action="../ReviewServlet" method="post">
+		<form action="ReviewServlet" method="post">
 			<div class="form-group">
 				<label for="bookName">Book Name:</label> <input type="text"
 					id="Book_Name" size="50" placeholder="Book Name" name="bookName">
