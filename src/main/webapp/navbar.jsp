@@ -15,6 +15,7 @@
 						Books</a></li>
 				<li class="nav-item"><a class="nav-link" href="<%=request.getContextPath()%>/login.jsp">Login</a></li>
 				<li class="nav-item"><a class="nav-link" href="UserServlet/dashboard">Admin Dashboard</a></li>
+				<li class="nav-item"><a class="nav-link" href="ProfileServlet">My Profile</a></li>
 			</ul>
 		</div>
 	</nav>

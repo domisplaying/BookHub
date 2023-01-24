@@ -31,7 +31,6 @@ success">Add New User</a>
 						<th>Name</th>
 						<th>Password</th>
 						<th>Email</th>
-						<th>Type</th>
 						<th>Actions</th>
 					</tr>
 				</thead>
