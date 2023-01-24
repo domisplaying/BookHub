@@ -31,7 +31,7 @@ public class UserServlet extends HttpServlet {
 	private static final String SELECT_USER_BY_ID = "select username, password, email from users_details where username = ?";
 	private static final String SELECT_ALL_USERS = "select * from users_details";
 	private static final String SELECT_USER = "select * from users_details where username = ? and password = ?";
-	private static final String DELETE_USERS_SQL = "delete from users_details where name = ?;";
+	private static final String DELETE_USERS_SQL = "delete from users_details where username = ?;";
 	private static final String UPDATE_USERS_SQL = "update users_details set username = ?,password= ?, email =? where username = ?;";
 
 	protected Connection getConnection() {
@@ -74,14 +74,12 @@ public class UserServlet extends HttpServlet {
 			case "/UserServlet/update":
 				updateUser(request, response);
 				break;
+			case "/UserServlet/delete":
+				deleteUser(request, response);
+				break;
 			case "/UserServlet/dashboard":
 				listUsers(request, response);
-				break;
-			
-			case "/UserServlet/login":
-				loginUser(request, response);
-				break;
-			
+				break;			
 			}
 		} catch (SQLException ex) {
 			throw new ServletException(ex);
@@ -149,31 +147,16 @@ public class UserServlet extends HttpServlet {
 		}
 	}
 	
-	
-	private void loginUser(HttpServletRequest request, HttpServletResponse response) throws SQLException, IOException, ServletException {
-		String action = request.getServletPath();
-		System.out.println(action);
-		HttpSession session = request.getSession();
-		String username = request.getParameter("loginUsername");
-		String password = request.getParameter("loginpassword");
-		try (Connection connection = getConnection(); PreparedStatement preparedStatement = connection.prepareStatement(SELECT_USER);) {
-			preparedStatement.setString(1, username);
-			preparedStatement.setString(2, password);
-
-			ResultSet rs = preparedStatement.executeQuery();
-			while (rs.next()) {
-				session.setAttribute("User_id", username);
-			}
-			
-			response.sendRedirect("http://localhost:8080/BookHub/");
-		}
-		catch (SQLException e) {
-			System.out.println("Problem with loginUser method!");
-			System.out.println(e.getMessage());
-		}
+	private void deleteUser(HttpServletRequest request, HttpServletResponse response) throws SQLException, IOException {
+		String name = request.getParameter("name");
 		
+		try (Connection connection = getConnection(); PreparedStatement statement = connection.prepareStatement(DELETE_USERS_SQL)) {
+			statement.setString(1, name);
+			int i = statement.executeUpdate();
+			
+			response.sendRedirect("http://localhost:8080/BookHub/UserServlet/dashboard");
+		}
 	}
-	
 
 	/**
 	 * @see HttpServlet#doPost(HttpServletRequest request, HttpServletResponse
