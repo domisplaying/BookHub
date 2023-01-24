@@ -87,8 +87,8 @@ public class ProfileServlet extends HttpServlet {
 		User user = new User("", "", "");
 		try (Connection connection = getConnection(); PreparedStatement preparedStatement = connection.prepareStatement(SELECT_USER);) {
 			HttpSession session = request.getSession();
-			//String user_id = (String) session.getAttribute("User_id");
-			preparedStatement.setString(1, "Sariya");
+			String user_id = (String) session.getAttribute("User_id");
+			preparedStatement.setString(1, user_id);
 			ResultSet rs = preparedStatement.executeQuery();
 			while (rs.next()) {
 				String name = rs.getString("username");
