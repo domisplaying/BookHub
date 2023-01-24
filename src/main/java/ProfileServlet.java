@@ -30,7 +30,7 @@ public class ProfileServlet extends HttpServlet {
 	private static final String SELECT_ALL_USERS = "select * from users_details";
 
 	private static final String SELECT_USER = "select * from users_details where username = ?";
-	private static final String DELETE_USERS_SQL = "delete from users_details where name = ?;";
+	private static final String DELETE_USERS_SQL = "delete from users_details where username = ?;";
 	private static final String UPDATE_USERS_SQL = "update users_details set username = ?,password= ?, email =? where username = ?;";
 	
 	protected Connection getConnection() {
@@ -69,6 +69,9 @@ public class ProfileServlet extends HttpServlet {
 				break;
 			case "/ProfileServlet/update":
 				updateProfile(request, response);
+				break;
+			case "/ProfileServlet/delete":
+				deleteProfile(request, response);
 				break;
 			case "/ProfileServlet/dashboard":
 				showProfile(request, response);
@@ -141,6 +144,17 @@ public class ProfileServlet extends HttpServlet {
 			int i = statement.executeUpdate();
 			
 			response.sendRedirect("http://localhost:8080/BookHub/ProfileServlet/dashboard");
+		}
+	}
+	
+	private void deleteProfile(HttpServletRequest request, HttpServletResponse response) throws SQLException, IOException {
+		String name = request.getParameter("name");
+		
+		try (Connection connection = getConnection(); PreparedStatement statement = connection.prepareStatement(DELETE_USERS_SQL)) {
+			statement.setString(1, name);
+			int i = statement.executeUpdate();
+			
+			response.sendRedirect("http://localhost:8080/BookHub/login.jsp");
 		}
 	}
 
