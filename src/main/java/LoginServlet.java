@@ -44,6 +44,8 @@ public class LoginServlet extends HttpServlet {
 		// TODO Auto-generated method stub
 		response.setContentType("text/html");
 		
+		HttpSession session = request.getSession();
+		
 		Boolean success = false;
 		
 		String n = request.getParameter("loginUsername");
@@ -70,23 +72,24 @@ public class LoginServlet extends HttpServlet {
 				success = false;
 			} else {
 				System.out.println(n);
+				session.setAttribute("User_id", n);
+				System.out.println("Exists: " + session.getAttribute("User_id"));
 				success = true;
+			}
+			if (success == true) {
+				System.out.println(n);
+				session.setAttribute("User_id", n);
+				writer.println("<h1>" + "You have successfully logged in!" + "</h1>" + "<br> <a href='index.jsp'>Click here to return back to the main page</a>");
+				writer.close();
+			} else {
+				writer.println("<h1>" + "Incorrect Username or password!" + "</h1>" + "<br> <a href='login.jsp'>Click here to login again</a>");
+				writer.close();
 			}
 		}
 
 		catch (Exception exception) {
 			System.out.println(exception);
 		}
-		if (success == true) {
-			HttpSession session = request.getSession();
-			session.setAttribute("User_id", n);
-			writer.println("<h1>" + "You have successfully logged in!" + "</h1>" + "<br> <a href='index.jsp'>Click here to return back to the main page</a>");
-			writer.close();
-		} else {
-			writer.println("<h1>" + "Incorrect Username or password!" + "</h1>" + "<br> <a href='login.jsp'>Click here to login again</a>");
-			writer.close();
-		}
-
 		doGet(request, response);
 	}
 
