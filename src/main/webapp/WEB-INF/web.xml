@@ -14,12 +14,22 @@
 		<servlet-name>UserServlet</servlet-name>
 		<servlet-class>UserServlet</servlet-class>
 	</servlet>
+	<servlet>
+		<servlet-name>ProfileServlet</servlet-name>
+		<servlet-class>ProfileServlet</servlet-class>
+	</servlet>
 	<servlet-mapping>
 		<servlet-name>UserServlet</servlet-name>
-		<url-pattern>/UserServlet/dashboard</url-pattern>
+		<url-pattern>/UserServlet/dashboard</url-pattern>	
 		<url-pattern>/UserServlet/edit</url-pattern>
 		<url-pattern>/UserServlet/update</url-pattern>
 		<url-pattern>/UserServlet/delete</url-pattern>
 	</servlet-mapping>
-
+	<servlet-mapping>
+		<servlet-name>ProfileServlet</servlet-name>
+		<url-pattern>/ProfileServlet/dashboard</url-pattern>
+		<url-pattern>/ProfileServlet/edit</url-pattern>
+		<url-pattern>/ProfileServlet/update</url-pattern>
+		<url-pattern>/ProfileServlet/delete</url-pattern>
+	</servlet-mapping>
 </web-app>

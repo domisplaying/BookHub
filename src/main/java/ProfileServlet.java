@@ -64,10 +64,13 @@ public class ProfileServlet extends HttpServlet {
 		System.out.println(action);
 		try {
 			switch (action) {
-			case "/ProfileServlet/dashboard":
-				showProfile(request, response);
+			case "/ProfileServlet/edit":
+				showEditForm(request, response);
 				break;
-			default: 
+			case "/ProfileServlet/update":
+				updateProfile(request, response);
+				break;
+			case "/ProfileServlet/dashboard":
 				showProfile(request, response);
 				break;
 			}
@@ -81,7 +84,7 @@ public class ProfileServlet extends HttpServlet {
 	
 	private void showProfile(HttpServletRequest request, HttpServletResponse response) throws SQLException, IOException, ServletException {
 		
-		List <User> user = new ArrayList <>();
+		User user = new User("", "", "");
 		try (Connection connection = getConnection(); PreparedStatement preparedStatement = connection.prepareStatement(SELECT_USER);) {
 			HttpSession session = request.getSession();
 			//String user_id = (String) session.getAttribute("User_id");
@@ -91,35 +94,54 @@ public class ProfileServlet extends HttpServlet {
 				String name = rs.getString("username");
 				String password = rs.getString("password");
 				String email = rs.getString("email");
-				user.add(new User(name, password, email));
+				user = new User(name, password, email);
 			}
 		}
 		catch (SQLException e) {
 			System.out.println("Problem with showProfile method!");
 			System.out.println(e.getMessage());
 		}
-		request.setAttribute("myProfile", user);
+		request.setAttribute("user", user);
 		request.getRequestDispatcher("/my_profile.jsp").forward(request, response);
-		
-		/**
-		List <User> users = new ArrayList <>();
-		try (Connection connection = getConnection(); PreparedStatement preparedStatement = connection.prepareStatement(SELECT_ALL_USERS);) {
+	}
+	
+	private void showEditForm(HttpServletRequest request, HttpServletResponse response) throws SQLException, ServletException, IOException {
+		String name = request.getParameter("name");
+		User existingUser = new User("", "", "");
+		try (Connection connection = getConnection(); PreparedStatement preparedStatement = connection.prepareStatement(SELECT_USER);) {
+			preparedStatement.setString(1, name);
 			ResultSet rs = preparedStatement.executeQuery();
 			while (rs.next()) {
-				String name = rs.getString("username");
+				name = rs.getString("username");
 				String password = rs.getString("password");
 				String email = rs.getString("email");
-				users.add(new User(name, password, email));
+				existingUser = new User(name, password, email);
 			}
 		}
 		catch (SQLException e) {
-			System.out.println("Problem with listUsers method!");
+			System.out.println("Show edit Form");
 			System.out.println(e.getMessage());
 		}
+		request.setAttribute("user", existingUser);
+		request.getRequestDispatcher("/profileEdit.jsp").forward(request, response);
+	}
+	
+	private void updateProfile(HttpServletRequest request, HttpServletResponse response) throws SQLException, IOException {
+		String oriName = request.getParameter("profileName");
+		String name = request.getParameter("profileUpdateName");
+		String password = request.getParameter("profileUpdatePassword");
+		String email = request.getParameter("profileUpdateEmail");
 		
-		request.setAttribute("listUsers", users);
-		request.getRequestDispatcher("/user_management.jsp").forward(request, response);
-		**/
+		try (Connection connection = getConnection(); PreparedStatement statement = connection.prepareStatement(UPDATE_USERS_SQL)) {
+			statement.setString(1, name);
+			statement.setString(2, password);
+			statement.setString(3, email);
+			statement.setString(4, oriName);
+			
+			int i = statement.executeUpdate();
+			
+			response.sendRedirect("http://localhost:8080/BookHub/ProfileServlet/dashboard");
+		}
 	}
 
 	/**
