@@ -20,7 +20,7 @@ class WishListTest {
 	void setUp() throws Exception {
 		wl = new WishList();
 		b1 = new Book("Book1", "I am a book", 24, 10, "Booker", "Comedy");
-		b2 = new Book("Book2", "I am a book", 2, 2, "Booker", "Thriller");
+		b2 = new Book("Book2", "I am a book", 2, 2, "Booker", "Action");
 		b3 = new Book("Book3", "I am a book", 10, 15, "Dan-yell", "Action");
 		b4 = new Book("Book4", "I am a book", 1, 5, "Lil Dil", "Romance");
 		b5 = new Book("Book5", "I am a book", 6, 17, "Haha", "Supernatural");
@@ -76,6 +76,24 @@ class WishListTest {
 		assertEquals(test2Wl.size(), 1);
 		List<Book> test3Wl = wl.findBooksByAuthor("Dominic");
 		assertEquals(test3Wl.size(), 0);
+	}
+	
+	@Test
+	void testFindBooksByCategory() {
+		List<Book> testWl = wl.findBooksByCategory("Action");
+		assertEquals(testWl.size(), 2);
+		List<Book> test2Wl = wl.findBooksByCategory("Romance");
+		assertEquals(test2Wl.size(), 1);
+		List<Book> test3Wl = wl.findBooksByCategory("Thriller");
+		assertEquals(test3Wl.size(), 0);
+	}
+	
+	@Test
+	void testFindBooksByPrice() {
+		List<Book> testWl = wl.booksByPrice(20);
+		assertEquals(testWl.size(), 5);
+		List<Book> test2Wl = wl.booksByPrice(10);
+		assertEquals(test2Wl.size(), 3);
 	}
 
 }

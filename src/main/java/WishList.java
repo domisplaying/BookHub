@@ -39,4 +39,24 @@ public class WishList {
 		}
 		return authorBooks;
 	}
+	
+	public List<Book> findBooksByCategory(String category) {
+		ArrayList<Book> categoryBooks = new ArrayList<>();
+		for (Book b : books) {
+			if (b.getCategory().equals(category)) {
+				categoryBooks.add(b);
+			}
+		}
+		return categoryBooks;
+	}
+	
+	public List<Book> booksByPrice(int price) {
+		ArrayList<Book> priceBooks = new ArrayList<>();
+		for (Book b : books) {
+			if (b.getPrice() <= price) {
+				priceBooks.add(b);
+			}
+		}
+		return priceBooks;
+	}
 }

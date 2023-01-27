@@ -1,7 +1,7 @@
 
 public class Book {
 
-	public Book(String bookName,String description ,Number quantity,Number price,String author,String category) {
+	public Book(String bookName,String description ,Number quantity,int price,String author,String category) {
 		super();
 		this.bookName = bookName;
 		this.description = description;
@@ -29,10 +29,10 @@ public class Book {
 	public void setQuantity(Number quantity) {
 		this.quantity = quantity;
 	}
-	public Number getPrice() {
+	public int getPrice() {
 		return price;
 	}
-	public void setPrice(Number price) {
+	public void setPrice(int price) {
 		this.price = price;
 	}
 	public String getAuthor() {
@@ -47,10 +47,11 @@ public class Book {
 	public void setCategory(String category) {
 		this.category = category;
 	}
+	
 	protected String bookName;
 	protected String description;
 	protected Number quantity;
-	protected Number price;
+	protected int price;
 	protected String author;
 	protected String category;
 	
