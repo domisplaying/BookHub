@@ -20,7 +20,7 @@ public class WishList {
 	public void addBook(Book book) {
 		if(books.size() != capacity) {
 			books.add(book);
-		}
+		} 
 	}
 	
 	public Book findBookByName(String bookName) {

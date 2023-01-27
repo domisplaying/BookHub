@@ -15,21 +15,21 @@ class WishListTest {
 	private Book b4;
 	private Book b5;
 	private final int WISHLIST_SIZE = 5;
-	
 
 	@BeforeEach
 	void setUp() throws Exception {
 		wl = new WishList();
 		b1 = new Book("Book1", "I am a book", 24, 10, "Booker", "Comedy");
 		b2 = new Book("Book2", "I am a book", 2, 2, "Booker", "Thriller");
-		b3 = new Book("Book3", "I am a book", 10, 15, "Booker", "Action");
-		b4 = new Book("Book4", "I am a book", 1, 5, "Booker", "Romance");
-		b5 = new Book("Book5", "I am a book", 6, 17, "Booker", "Supernatural");
+		b3 = new Book("Book3", "I am a book", 10, 15, "Dan-yell", "Action");
+		b4 = new Book("Book4", "I am a book", 1, 5, "Lil Dil", "Romance");
+		b5 = new Book("Book5", "I am a book", 6, 17, "Haha", "Supernatural");
 		wl.addBook(b1);
 		wl.addBook(b2);
 		wl.addBook(b3);
 		wl.addBook(b4);
 		wl.addBook(b5);
+		
 	}
 
 	@AfterEach
@@ -48,7 +48,8 @@ class WishListTest {
 
 	@Test
 	void testGetBooks() {
-		fail("Not yet implemented");
+		List<Book> testWl = wl.getBooks();
+		assertEquals(testWl.size(), WISHLIST_SIZE);
 	}
 	
 	@Test
@@ -61,12 +62,20 @@ class WishListTest {
 
 	@Test
 	void testFindBookByName() {
-		fail("Not yet implemented");
+		Book testWl = wl.findBookByName("Book1");
+		assertEquals(testWl, b1);
+		Book test2Wl = wl.findBookByName("Book6");
+		assertEquals(test2Wl, null);
 	}
 
 	@Test
 	void testFindBooksByAuthor() {
-		fail("Not yet implemented");
+		List<Book> testWl = wl.findBooksByAuthor("Booker");
+		assertEquals(testWl.size(), 2);
+		List<Book> test2Wl = wl.findBooksByAuthor("Dan-yell");
+		assertEquals(test2Wl.size(), 1);
+		List<Book> test3Wl = wl.findBooksByAuthor("Dominic");
+		assertEquals(test3Wl.size(), 0);
 	}
 
 }
