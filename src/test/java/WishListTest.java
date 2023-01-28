@@ -37,16 +37,6 @@ class WishListTest {
 	}
 
 	@Test
-	void testWishlist() {
-		fail("Not yet implemented");
-	}
-
-	@Test
-	void testWishlistInt() {
-		fail("Not yet implemented");
-	}
-
-	@Test
 	void testGetBooks() {
 		List<Book> testWl = wl.getBooks();
 		assertEquals(testWl.size(), WISHLIST_SIZE);
