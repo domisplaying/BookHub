@@ -101,6 +101,8 @@ public class BookServlet extends HttpServlet {
 			
 			
 			try {
+				int c2 = Integer.parseInt(c);
+	            int d2 = Integer.parseInt(d);
 				Class.forName("com.mysql.jdbc.Driver");
 				Connection con = DriverManager.getConnection(
 				password.port_number, "root", password.my_password);
@@ -110,8 +112,8 @@ public class BookServlet extends HttpServlet {
 				ps.setString(1, n);
 				ps.setString(2, e);
 				ps.setString(3, p);
-				ps.setString(4, c);
-				ps.setString(5, d);
+				ps.setInt(4, c2);
+				ps.setInt(5, d2);
 				ps.setString(6, f);
 				
 					
@@ -130,6 +132,32 @@ public class BookServlet extends HttpServlet {
 				}
 			doGet(request, response);
 		}
+		
+		
+		protected void deleteUser(HttpServletRequest request, HttpServletResponse response)
+				throws SQLException, IOException {
+				response.setContentType("text/html");
+			
+			PrintWriter out = response.getWriter();
+			String n = request.getParameter("bookName");
+			String p = request.getParameter("author");
+			String e = request.getParameter("description");
+			String c = request.getParameter("price");
+			String d = request.getParameter ("quantity");
+			String f  = request.getParameter("category");
+				
+				try (Connection connection = getConnection(); PreparedStatement statement =
+				connection.prepareStatement(DELETE_Book_SQL);) {
+					int c2 = Integer.parseInt(c);
+		            int d2 = Integer.parseInt(d);
+		            
+				statement.setString(1, n);
+				int i = statement.executeUpdate();
+				}
+			
+				response.sendRedirect("http://localhost:8080/BookHub/checkout.jsp/BookServlet/dashboard");
+				}
+
 
 }
 
