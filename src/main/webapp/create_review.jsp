@@ -15,12 +15,17 @@
 		<form action="ReviewServlet" method="post">
 			<div class="form-group">
 				<label for="bookName">Book Name:</label> <input type="text"
-					id="Book_Name" size="50" placeholder="Book Name" name="bookName">
+					id="bookName" size="50" placeholder="Book Name" name="bookName">
 			</div>
 			<br>
 			<div class="form-group">
 				<label for="reviewText">Review:</label> <input type="text"
-					id="Review_Txt" size="50" placeholder="Review" name="Reviewtxt">
+					id="reviewTxt" size="50" placeholder="Review" name="reviewTxt">
+			</div>
+			<br>
+			<div class="form-group">
+				<label for="Username">Username:</label> <input type="text"
+					id="Username" size="50" placeholder="Username" name="Username">
 			</div>
 			<br>
 			<p class="star-rating">
@@ -30,7 +35,7 @@
     			<i class="my-star star-4" data-star="4"></i>
     			<i class="my-star star-5" data-star="5"></i>
 			</p>
-			<input type="number" readonly id="output">
+			<input type="number" readonly id="output" name="output">
 			<br>
 			<button type="submit" class="btn btn-primary" value="Call Servlet">Post</button>
 		</form>

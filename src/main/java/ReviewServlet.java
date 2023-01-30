@@ -8,6 +8,7 @@ import java.io.PrintWriter;
 import java.sql.Connection;
 import java.sql.DriverManager;
 import java.sql.PreparedStatement;
+import java.time.LocalDateTime;
 
 /**
  * Servlet implementation class ReviewServlet
@@ -40,25 +41,30 @@ public class ReviewServlet extends HttpServlet {
 			
 			PrintWriter out = response.getWriter();
 			
-			String n = request.getParameter("reviewText");
-			String p = request.getParameter("rating");
+			String s = request.getParameter("Username");
+			String b = request.getParameter("bookName");
+			String n = request.getParameter("reviewTxt");
+			String q = request.getParameter("output");
+			String d = LocalDateTime.now().toString();
 			
 			try {
 				Class.forName("com.mysql.jdbc.Driver");
 				Connection con = DriverManager.getConnection(
 				password.port_number, "root", password.my_password);
 				
-				PreparedStatement ps = con.prepareStatement("insert into user_details values(?,?,?)");
+				PreparedStatement ps = con.prepareStatement("insert into reviews(User_id,bookName,Review_txt,Review_rating,Date_posted) values(?,?,?,?,?)");
 				
-				ps.setString(1, n);
-				ps.setString(3, p);
+				ps.setString(1, s);
+				ps.setString(2, b);
+				ps.setString(3, n);
+				ps.setString(4, q);
+				ps.setString(5, d);
 				
 				int i = ps.executeUpdate();
 				
 				if (i > 0){
 					PrintWriter writer = response.getWriter();
-					writer.println("<h1>" + "You have successfully posted a review!" +
-					"</h1>" + "<br> <a href='login.jsp'>Click here to login</a>");
+					writer.println("<h1>" + "You whave successfully posted a review!" +"</h1>");
 					writer.close();
 					}
 				}
