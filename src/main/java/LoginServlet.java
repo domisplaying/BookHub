@@ -49,7 +49,6 @@ public class LoginServlet extends HttpServlet {
 		Boolean success = false;
 		
 		String n = request.getParameter("loginUsername");
-		
 		String p = request.getParameter("loginPassword");
 		
 		PrintWriter writer = response.getWriter();
