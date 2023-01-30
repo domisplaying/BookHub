@@ -113,21 +113,24 @@ public class GetReview extends HttpServlet {
 	
 	private void showEditForm(HttpServletRequest request, HttpServletResponse response) throws SQLException, ServletException, IOException {
 		String name = request.getParameter("name");
-		Reviews existingReview = new Reviews("", "", "",  , "");
+		Reviews existingReview = new Reviews("", "", "", null, null, "") ;
 		try (Connection connection = getConnection(); PreparedStatement preparedStatement = connection.prepareStatement(SELECT_REVIEW_BY_ID);) {
 			preparedStatement.setString(1, name);
 			ResultSet rs = preparedStatement.executeQuery();
 			while (rs.next()) {
-				name = rs.getString("username");
-				String password = rs.getString("password");
-				String email = rs.getString("email");
+				String Username = rs.getString("User_id");
+				String book = rs.getString("bookName");
+				String review_txt = rs.getString("Review_txt");
+				Integer rating = rs.getInt("Review_rating");
+				String date = rs.getString("Date_posted");
+				Integer review_id = rs.getInt("Review_id");
 				existingReview = new Reviews(Username, book, review_txt, rating, review_id, date);
 			}
 		}
 		catch (SQLException e) {
 			System.out.println(e.getMessage());
 		}
-		request.setAttribute("user", existingUser);
+		request.setAttribute("Review", existingReview);
 		request.getRequestDispatcher("/userEdit.jsp").forward(request, response);
 	}
 	
