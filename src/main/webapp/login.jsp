@@ -23,7 +23,7 @@
 					type="password" id="loginPassword" size="51", name="loginPassword"
 					placeholder="Password">
 			</div><br>
-			<button type="submit" class="btn btn-primary" value="Call Servlet">Login</button>
+			<button id="loginButton" type="submit" class="btn btn-primary" value="Call Servlet">Login</button>
 		</form><br>
 		<a href="sign_up.jsp">Don't have an account? Sign up now</a>	
 	</div>
