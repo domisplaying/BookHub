@@ -20,7 +20,7 @@
 		<div class="row">
 		<div class="content">
             <h3>up to 75% off</h3>
-            <p>Get the latest books at the best price!</p>
+            <p>Get the latest books at the best prices!</p>
             <a href="all_books.jsp" class="btn btn-primary">shop now</a>
         </div>
 

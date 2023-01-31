@@ -52,8 +52,8 @@ public class LoginServlet extends HttpServlet {
 		String p = request.getParameter("loginPassword");
 		
 		PrintWriter writer = response.getWriter();
-		writer.println("<h1>Username: " + n + "</h1>");
-		writer.println("<h1>Password: " + p + "</h1>");
+		writer.println("<h2>Username: " + n + "</h2>");
+		writer.println("<h2>Password: " + p + "</h2>");
 		
 		try {
 			Class.forName("com.mysql.jdbc.Driver");
@@ -79,7 +79,7 @@ public class LoginServlet extends HttpServlet {
 			if (success == true) {
 				System.out.println(n);
 				session.setAttribute("User_id", n);
-				writer.println("<h1>" + "You have successfully logged in!" + "</h1>" + "<br> <a href='index.jsp'>Click here to return back to the main page</a>");
+				writer.println("<h1 id='loginSuccessMessage'>" + "You have successfully logged in!" + "</h1>" + "<br> <a href='index.jsp'>Click here to return back to the main page</a>");
 				writer.close();
 			} else {
 				writer.println("<h1>" + "Incorrect Username or password!" + "</h1>" + "<br> <a href='login.jsp'>Click here to login again</a>");
