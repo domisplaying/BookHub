@@ -1,7 +1,9 @@
+import java.util.ArrayList;
+import java.util.List;
 
 public class Book {
 
-	public Book(String bookName,String description ,Number quantity,int price,String author,String category) {
+	public Book(String bookName,String description ,int quantity,int price,String author,String category) {
 		super();
 		this.bookName = bookName;
 		this.description = description;
@@ -11,6 +13,28 @@ public class Book {
 		this.category = category;
 	}
 	
+	private ArrayList<Book> books = new ArrayList<>();
+	private int capacity;
+	
+	public Book() {
+		this.capacity = 30;
+	}
+	
+	public Book(int capacity) {
+		this.capacity = capacity;
+	}
+	
+	public List<Book> getBooks() {
+		return books;
+	}
+	
+	public void addBook(Book book) {
+		if(books.size() != capacity) {
+			books.remove(book);
+		} 
+	}
+	
+
 	public String getBookName() {
 		return bookName;
 	}
@@ -23,10 +47,10 @@ public class Book {
 	public void setDescription(String description) {
 		this.description = description;
 	}
-	public Number getQuantity() {
+	public int getQuantity() {
 		return quantity;
 	}
-	public void setQuantity(Number quantity) {
+	public void setQuantity(int quantity) {
 		this.quantity = quantity;
 	}
 	public int getPrice() {
@@ -50,9 +74,10 @@ public class Book {
 	
 	protected String bookName;
 	protected String description;
-	protected Number quantity;
+	protected int quantity;
 	protected int price;
 	protected String author;
 	protected String category;
+
 	
 }
