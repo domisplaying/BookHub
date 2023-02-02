@@ -7,6 +7,7 @@
 <title>BookHub</title>
 <link rel="stylesheet" href="css/bootstrap.css"></link>
 <link rel="stylesheet" type="text/css" href="css/BookHub/createReview.css"></link>
+<link rel="stylesheet" type="text/css" href="css/BookHub/account.css"></link>
 </head>
 <body>
 	<%@include file="navbar.jsp"%>
@@ -23,11 +24,6 @@
 					id="reviewTxt" size="50" placeholder="Review" name="reviewTxt">
 			</div>
 			<br>
-			<div class="form-group">
-				<label for="Username">Username:</label> <input type="text"
-					id="Username" size="50" placeholder="Username" name="Username">
-			</div>
-			<br>
 			<p class="star-rating">
     			<i class="my-star star-1" data-star="1"></i>
     			<i class="my-star star-2" data-star="2"></i>
@@ -36,6 +32,7 @@
     			<i class="my-star star-5" data-star="5"></i>
 			</p>
 			<input type="number" readonly id="output" name="output">
+			<br>
 			<br>
 			<button type="submit" class="btn btn-primary" value="Call Servlet">Post</button>
 		</form>

@@ -30,7 +30,7 @@
 	<p class="card-text">Summers span decades. Winter can last a lifetime. And the struggle for the Iron Throne has begun....</p>
 	 <p>$12.47</p>
 	 <a href="#" class="btn btn-primary">Reviews</a>
-    </div>	
+    </div>
     </div>
 
     <div class="card" style="width: 13rem;">
@@ -40,7 +40,7 @@
     <p class="card-text">Children.</p>
     <p class="card-text">It's a new school year, and Greg Heffley finds himself thrust into middle school, where ...</p>
     <p class="card-text">$16</p>
-    <a href="reviews.jsp" class="btn btn-primary">Reviews</a>
+    <a href="GetReview" class="btn btn-primary">Reviews</a>
     </div>
     </div>
     

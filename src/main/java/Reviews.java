@@ -1,13 +1,13 @@
 
 public class Reviews {
-	public Reviews(String username, String bookName, String reviewTxt, Integer review_id, Integer review_rating,String date_posted) {
+	public Reviews(Integer review_id, String username, String bookName, String reviewTxt, Integer review_rating,String date_posted) {
 		super();
-		Username = username;
+		this.Review_id = review_id;
+		this.Username = username;
 		this.bookName = bookName;
 		this.reviewTxt = reviewTxt;
-		Review_id = review_id;
-		Review_rating = review_rating;
-		Date_posted = date_posted;
+		this.Review_rating = review_rating;
+		this.Date_posted = date_posted;
 	}
 	public String getUsername() {
 		return Username;

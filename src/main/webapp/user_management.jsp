@@ -41,8 +41,8 @@ success">Add New User</a>
 							<td><c:out value="${user.password}" /></td>
 							<td><c:out value="${user.email}" /></td>
 							<td><a href="edit?name=<c:out value='${user.name}'/>">Edit</a>
-								&nbsp;&nbsp;&nbsp;&nbsp; <a
-								href="delete?name=<c:out value='${user.name}' />">Delete</a></td>
+								&nbsp;&nbsp;&nbsp;&nbsp; 
+							<a href="delete?name=<c:out value='${user.name}' />">Delete</a></td>
 						</tr>
 					</c:forEach>
 				</tbody>
