@@ -1,9 +1,11 @@
-import java.io.IOException;
 import javax.servlet.ServletException;
 import javax.servlet.annotation.WebServlet;
 import javax.servlet.http.HttpServlet;
 import javax.servlet.http.HttpServletRequest;
 import javax.servlet.http.HttpServletResponse;
+import javax.servlet.http.HttpSession;
+
+import java.io.IOException;
 import java.io.PrintWriter;
 import java.sql.Connection;
 import java.sql.DriverManager;
@@ -39,9 +41,10 @@ public class ReviewServlet extends HttpServlet {
 		protected void doPost(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
 			response.setContentType("text/html");
 			
+			HttpSession session = request.getSession();
 			PrintWriter out = response.getWriter();
 			
-			String s = request.getParameter("Username");
+			String s = (String) session.getAttribute("User_id");
 			String b = request.getParameter("bookName");
 			String n = request.getParameter("reviewTxt");
 			String q = request.getParameter("output");
@@ -64,7 +67,7 @@ public class ReviewServlet extends HttpServlet {
 				
 				if (i > 0){
 					PrintWriter writer = response.getWriter();
-					writer.println("<h1>" + "You whave successfully posted a review!" +"</h1>");
+					writer.println("<h1>" + "You have successfully posted a review!" +"</h1>" + "<br> <a href='index.jsp'>Click here to return back to the main page</a>");
 					writer.close();
 					}
 				}

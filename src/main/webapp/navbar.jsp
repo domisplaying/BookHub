@@ -10,7 +10,7 @@
 				<li class="nav-item"><a class="nav-link" href="<%=request.getContextPath()%>/all_books.jsp">All
 						Books </a></li>
 						<li class="nav-item"><a class="nav-link" href="<%=request.getContextPath()%>/categories.jsp">Categories</a></li>
-				<li class="nav-item"><a class="nav-link" href="<%=request.getContextPath()%>/reviews_main.jsp">Reviews</a></li>
+				<li class="nav-item"><a class="nav-link" href="<%=request.getContextPath()%>/GetReview">Reviews</a></li>
 				<li class="nav-item"><a class="nav-link" href="<%=request.getContextPath()%>/sell_books.jsp">Sell
 						Books</a></li>
 				<li class="nav-item"><a class="nav-link" href="<%=request.getContextPath()%>/login.jsp">Login</a></li>
