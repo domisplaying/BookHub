@@ -23,6 +23,14 @@
     <testng.groupId>org.testng</testng.groupId>
     <testng.artifactId>testng</testng.artifactId>
     <testng.version>6.9.10</testng.version>
+    
+    <jacoco.groupId>org.jacoco</jacoco.groupId>
+    <jacoco.artifactId>jacoco-maven-plugin</jacoco.artifactId>
+    <jacoco.version>0.8.7</jacoco.version>
+    
+    <sonar.java.coveragePlugin>jacoco</sonar.java.coveragePlugin>
+    <sonar.dynamicAnalysis>reuseReports</sonar.dynamicAnalysis>
+    <sonar.language>java</sonar.language>
   </properties>
   
 	<dependencies>
@@ -87,6 +95,26 @@
       <plugin>
         <artifactId>maven-war-plugin</artifactId>
         <version>3.2.3</version>
+      </plugin>
+      <plugin>
+      	<groupId>${jacoco.groupId}</groupId>
+      	<artifactId>${jacoco.artifactId}</artifactId>
+      	<version>${jacoco.version}</version>
+      	<executions>
+      		<execution>
+      			<id>prepare-agent</id>
+      			<goals>
+      				<goal>prepare-agent</goal>
+      			</goals>
+  			</execution>
+  	      	<execution>
+      			<id>report</id>
+      			<phase>prepare-package</phase>
+      			<goals>
+      				<goal>report</goal>
+      			</goals>
+			</execution>
+      	</executions>
       </plugin>
     </plugins>
   </build>
