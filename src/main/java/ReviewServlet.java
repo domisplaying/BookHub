@@ -67,7 +67,7 @@ public class ReviewServlet extends HttpServlet {
 				
 				if (i > 0){
 					PrintWriter writer = response.getWriter();
-					writer.println("<h1>" + "You have successfully posted a review!" +"</h1>" + "<br> <a href='index.jsp'>Click here to return back to the main page</a>");
+					writer.println("<h1 id='reviewSuccessMessage'>" + "You have successfully posted a review!" +"</h1>" + "<br> <a href='index.jsp'>Click here to return back to the main page</a>");
 					writer.close();
 					}
 				}
