@@ -1,10 +1,10 @@
-import static org.junit.jupiter.api.Assertions.*;
+import org.testng.annotations.Test;
 
-import java.util.List;
+import org.testng.annotations.BeforeTest;
+import org.testng.Assert;
+import org.testng.annotations.AfterTest;
 
-import org.junit.jupiter.api.AfterEach;
-import org.junit.jupiter.api.BeforeEach;
-import org.junit.jupiter.api.Test;
+import java.util.*;
 
 class ReviewTest {
 	
@@ -16,7 +16,7 @@ class ReviewTest {
 	private Reviews r5;
 	private final int REVIEWS_SIZE = 5;
 
-	@BeforeEach
+	@BeforeTest
 	void setUp() throws Exception {
 		rw = new ReviewList();
 		r1 = new Reviews(3, "dom", "game of thrones", "good", 4,"2023-02-01");
@@ -31,35 +31,35 @@ class ReviewTest {
 		rw.addReviews(r5);
 	}
 
-	@AfterEach
+	@AfterTest
 	void tearDown() throws Exception {
 	}
 	
 	@Test
 	void testGetReviews() {
 		List<Reviews> testWl = rw.getReviews();
-		assertEquals(testWl.size(),REVIEWS_SIZE);
+		Assert.assertEquals(testWl.size(),REVIEWS_SIZE );
 	}
 	
 	@Test
 	void testAddReview() {
 		List<Reviews> testWl = rw.getReviews();
-		assertEquals(testWl.size(), REVIEWS_SIZE);
+		Assert.assertEquals(testWl.size(), REVIEWS_SIZE );
 		rw.addReviews(r1);
-		assertEquals(testWl.size(), REVIEWS_SIZE + 1);
+		Assert.assertEquals(testWl.size(), REVIEWS_SIZE + 1);
 	}
 	@Test
 	void testEditReview() {
 		List<Reviews> testWl = rw.getReviews();
-		assertEquals(testWl.size(), REVIEWS_SIZE);
+		Assert.assertEquals(testWl.size(), REVIEWS_SIZE );
 		rw.UpdateReviews(1,r1);
 	}
 	@Test
 	void testDeleteReview() {
 		List<Reviews> testWl = rw.getReviews();
-		assertEquals(testWl.size(), REVIEWS_SIZE);
+		Assert.assertEquals(testWl.size(), REVIEWS_SIZE );
 		rw.deleteReviews(r1);
-		assertEquals(testWl.size(), REVIEWS_SIZE - 1 );
+		Assert.assertEquals(testWl.size(), REVIEWS_SIZE - 1 );
 	}
 
 }

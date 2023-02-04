@@ -14,6 +14,10 @@
 	<div class="container-fluid accountScreen">
 		<div class="title">Review a book:</div>
 		<form action="ReviewServlet" method="post">
+		<div class="form-group">
+				<label for="userName"> User name:</label> <input type="text"
+					id="userName" size="50" placeholder="User Name" name="userName">
+			</div>
 			<div class="form-group">
 				<label for="bookName">Book Name:</label> <input type="text"
 					id="bookName" size="50" placeholder="Book Name" name="bookName">
@@ -34,7 +38,7 @@
 			<input type="number" readonly id="output" name="output">
 			<br>
 			<br>
-			<button type="submit" class="btn btn-primary" value="Call Servlet">Post</button>
+			<button id="createReview" type="submit" class="btn btn-primary" value="Call Servlet">Post</button>
 		</form>
 	</div>
 </body>

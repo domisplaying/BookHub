@@ -44,7 +44,7 @@ public class ReviewServlet extends HttpServlet {
 			HttpSession session = request.getSession();
 			PrintWriter out = response.getWriter();
 			
-			String s = (String) session.getAttribute("User_id");
+			String s = request.getParameter("userName");
 			String b = request.getParameter("bookName");
 			String n = request.getParameter("reviewTxt");
 			String q = request.getParameter("output");
