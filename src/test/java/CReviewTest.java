@@ -17,9 +17,7 @@ public class CReviewTest {
 	  
 	  // Go to BookHub link
 	  webDriver.navigate().to("http://localhost:8090/BookHub/create_review.jsp");
-	  
-	  WebElement userName = webDriver.findElement(By.id("userName"));
-	  userName.sendKeys("boi boi");
+
 	  WebElement bookName = webDriver.findElement(By.id("bookName"));
 	  bookName.sendKeys("game of thrones");
 	  WebElement reviewTxt = webDriver.findElement(By.id("reviewTxt"));
