@@ -48,7 +48,7 @@ public class ReviewServlet extends HttpServlet {
 			String s = request.getParameter("userName");
 			String b = request.getParameter("bookName");
 			String n = request.getParameter("reviewTxt");
-			String q = request.getParameter("Rating");
+			String q = request.getParameter("reviewRating");
 			String d = LocalDateTime.now().toString();
 			
 			try {
