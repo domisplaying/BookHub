@@ -13,27 +13,7 @@ public class Book {
 		this.category = category;
 	}
 	
-	private ArrayList<Book> books = new ArrayList<>();
-	private int capacity;
-	
-	public Book() {
-		this.capacity = 30;
-	}
-	
-	public Book(int capacity) {
-		this.capacity = capacity;
-	}
-	
-	public List<Book> getBooks() {
-		return books;
-	}
-	
-	public void addBook(Book book) {
-		if(books.size() != capacity) {
-			books.remove(book);
-		} 
-	}
-	
+
 
 	public String getBookName() {
 		return bookName;
