@@ -1,9 +1,10 @@
-import org.testng.annotations.Test;
-import org.testng.annotations.BeforeTest;
-import org.testng.Assert;
-import org.testng.annotations.AfterTest;
+import static org.junit.jupiter.api.Assertions.*;
 
-import java.util.*;
+import java.util.List;
+
+import org.junit.jupiter.api.AfterEach;
+import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Test;
 
 public class WishListTest {
 	
@@ -19,56 +20,56 @@ public class WishListTest {
 	public void testGetBooks() {
 		//note that the testAddBook ran first meaning there are 2 book1
 		List<Book> testWl = wl.getBooks();
-		Assert.assertEquals(testWl.size(), WISHLIST_SIZE + 1);
+		assertEquals(testWl.size(), WISHLIST_SIZE + 1);
 	}
 
 	@Test
 	public void testFindBookByName() {
 		Book testWl = wl.findBookByName("Book1");
-		Assert.assertEquals(testWl, b1);
+		assertEquals(testWl, b1);
 		Book test2Wl = wl.findBookByName("Book6");
-		Assert.assertEquals(test2Wl, null);
+		assertEquals(test2Wl, null);
 	}
 
 	@Test
 	public void testFindBooksByAuthor() {
 		List<Book> testWl = wl.findBooksByAuthor("Booker");
 		//note that the testAddBook ran first meaning there are 2 book1
-		Assert.assertEquals(testWl.size(), 3);
+		assertEquals(testWl.size(), 3);
 		List<Book> test2Wl = wl.findBooksByAuthor("Dan-yell");
-		Assert.assertEquals(test2Wl.size(), 1);
+		assertEquals(test2Wl.size(), 1);
 		List<Book> test3Wl = wl.findBooksByAuthor("Dominic");
-		Assert.assertEquals(test3Wl.size(), 0);
+		assertEquals(test3Wl.size(), 0);
 	}
 	
 	@Test
 	public void testFindBooksByCategory() {
 		List<Book> testWl = wl.findBooksByCategory("Action");
-		Assert.assertEquals(testWl.size(), 2);
+		assertEquals(testWl.size(), 2);
 		List<Book> test2Wl = wl.findBooksByCategory("Romance");
-		Assert.assertEquals(test2Wl.size(), 1);
+		assertEquals(test2Wl.size(), 1);
 		List<Book> test3Wl = wl.findBooksByCategory("Thriller");
-		Assert.assertEquals(test3Wl.size(), 0);
+		assertEquals(test3Wl.size(), 0);
 	}
 	
 	@Test
 	public void testFindBooksByPrice() {
 		//note that the testAddBook ran first meaning there are 2 book1
 		List<Book> testWl = wl.booksByPrice(20);
-		Assert.assertEquals(testWl.size(), 6);
+		assertEquals(testWl.size(), 6);
 		List<Book> test2Wl = wl.booksByPrice(10);
-		Assert.assertEquals(test2Wl.size(), 4);
+		assertEquals(test2Wl.size(), 4);
 	}
 	
 	@Test
 	public void testAddBook() {
 		List<Book> testWl = wl.getBooks();
-		Assert.assertEquals(testWl.size(), WISHLIST_SIZE);
+		assertEquals(testWl.size(), WISHLIST_SIZE);
 		wl.addBook(b1);
-		Assert.assertEquals(testWl.size(), WISHLIST_SIZE + 1);
+		assertEquals(testWl.size(), WISHLIST_SIZE + 1);
 	}
 	
-	@BeforeTest
+	@BeforeEach
 	public void beforeTest() {
 		wl = new WishList();
 		b1 = new Book("Book1", "I am a book", 24, 10, "Booker", "Comedy");
@@ -83,7 +84,7 @@ public class WishListTest {
 		wl.addBook(b5);
 	}
 
-	@AfterTest
+	@AfterEach
 	public void afterTest() {
 	}
 
