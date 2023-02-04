@@ -27,16 +27,10 @@
 				<label for="reviewText">Review:</label> <input type="text"
 					id="reviewTxt" size="50" placeholder="Review" name="reviewTxt">
 			</div>
-			<br>
-			<p class="star-rating">
-    			<i class="my-star star-1" data-star="1"></i>
-    			<i class="my-star star-2" data-star="2"></i>
-    			<i class="my-star star-3" data-star="3"></i>
-    			<i class="my-star star-4" data-star="4"></i>
-    			<i class="my-star star-5" data-star="5"></i>
-			</p>
-			<input type="number" readonly id="output" name="output">
-			<br>
+			<div class="form-group">
+				<label for="reviewRating">Rating:</label> <input type="number"
+					id="reviewRating" size="50" placeholder="Rating" name="reviewRating">
+			</div>
 			<br>
 			<button id="createReview" type="submit" class="btn btn-primary" value="Call Servlet">Post</button>
 		</form>
