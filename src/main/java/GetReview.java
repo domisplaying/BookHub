@@ -154,7 +154,7 @@ public class GetReview extends HttpServlet {
 			
 			int i = statement.executeUpdate();
 			
-			response.sendRedirect("http://localhost:8080/BookHub/GetReview");
+			response.sendRedirect("http://localhost:8090/BookHub/GetReview");
 		}
 	}
 	
@@ -165,7 +165,7 @@ public class GetReview extends HttpServlet {
 			statement.setInt(1, Review_id);
 			int i = statement.executeUpdate();
 			
-			response.sendRedirect("http://localhost:8080/BookHub/GetReview");
+			response.sendRedirect("http://localhost:8090/BookHub/GetReview");
 		}
 	}
 	

@@ -155,7 +155,7 @@ public class BookServlet extends HttpServlet {
 				int i = statement.executeUpdate();
 				}
 			
-				response.sendRedirect("http://localhost:8080/BookHub/checkout.jsp/BookServlet/dashboard");
+				response.sendRedirect("http://localhost:8090/BookHub/checkout.jsp/BookServlet/dashboard");
 				}
 
 

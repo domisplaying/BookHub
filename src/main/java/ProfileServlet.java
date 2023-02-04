@@ -143,7 +143,7 @@ public class ProfileServlet extends HttpServlet {
 			
 			int i = statement.executeUpdate();
 			
-			response.sendRedirect("http://localhost:8080/BookHub/ProfileServlet/dashboard");
+			response.sendRedirect("http://localhost:8090/BookHub/ProfileServlet/dashboard");
 		}
 	}
 	
@@ -154,7 +154,7 @@ public class ProfileServlet extends HttpServlet {
 			statement.setString(1, name);
 			int i = statement.executeUpdate();
 			
-			response.sendRedirect("http://localhost:8080/BookHub/login.jsp");
+			response.sendRedirect("http://localhost:8090/BookHub/login.jsp");
 		}
 	}
 

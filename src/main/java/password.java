@@ -1,4 +1,4 @@
 public class password {
-	public static String my_password = "password";
-	public static String port_number = "jdbc:mysql://localhost:3307/book_hub";
+	public static String my_password = "dom'spassword";
+	public static String port_number = "jdbc:mysql://localhost:3308/book_hub";
 }
