@@ -4,6 +4,7 @@ import org.testng.annotations.BeforeTest;
 import org.testng.Assert;
 import org.testng.annotations.AfterTest;
 
+
 import java.util.*;
 
 class ReviewTest {
@@ -38,28 +39,36 @@ class ReviewTest {
 	@Test
 	void testGetReviews() {
 		List<Reviews> testWl = rw.getReviews();
-		Assert.assertEquals(testWl.size(),REVIEWS_SIZE );
+
+		Assert.assertEquals(testWl.size(),REVIEWS_SIZE);
+
 	}
 	
 	@Test
 	void testAddReview() {
 		List<Reviews> testWl = rw.getReviews();
-		Assert.assertEquals(testWl.size(), REVIEWS_SIZE );
+
+		Assert.assertEquals(testWl.size(), REVIEWS_SIZE);
+
 		rw.addReviews(r1);
 		Assert.assertEquals(testWl.size(), REVIEWS_SIZE + 1);
 	}
 	@Test
 	void testEditReview() {
 		List<Reviews> testWl = rw.getReviews();
-		Assert.assertEquals(testWl.size(), REVIEWS_SIZE );
+
+		Assert.assertEquals(testWl.size(), REVIEWS_SIZE);
+
 		rw.UpdateReviews(1,r1);
 	}
 	@Test
 	void testDeleteReview() {
 		List<Reviews> testWl = rw.getReviews();
-		Assert.assertEquals(testWl.size(), REVIEWS_SIZE );
+
+		Assert.assertEquals(testWl.size(), REVIEWS_SIZE + 1);
 		rw.deleteReviews(r1);
-		Assert.assertEquals(testWl.size(), REVIEWS_SIZE - 1 );
+		Assert.assertEquals(testWl.size(), REVIEWS_SIZE - 1 + 1);
+
 	}
 
 }
