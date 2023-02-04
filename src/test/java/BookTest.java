@@ -41,17 +41,13 @@ class BookTest {
 	@Test
 	void testGetBooks() {
 		List<Book> testBt = bt.getBooks();
-
 		Assert.assertEquals(testBt.size(),BOOK_SIZE);
-
 	}
 	
 	@Test
 	void testAddBook() {
 		List<Book> testBt = bt.getBooks();
-
 		Assert.assertEquals(testBt.size(), BOOK_SIZE);
-
 		bt.addBook(b1);
 		Assert.assertEquals(testBt.size(), BOOK_SIZE + 1);
 	}
@@ -59,15 +55,12 @@ class BookTest {
 	@Test
 	void testEditBook() {
 		List<Book> testBt = bt.getBooks();
-
 		Assert.assertEquals(testBt.size(), BOOK_SIZE);
-
 		bt.UpdateBook(1,b1);
 	}
 	@Test
 	void testDeleteBook() {
 		List<Book> testBt = bt.getBooks();
-
 		Assert.assertEquals(testBt.size(), BOOK_SIZE + 1);
 		bt.deleteBook(b1);
 		Assert.assertEquals(testBt.size(), BOOK_SIZE - 1 + 1 );

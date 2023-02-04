@@ -43,11 +43,12 @@ public class ReviewServlet extends HttpServlet {
 			
 			HttpSession session = request.getSession();
 			PrintWriter out = response.getWriter();
+			Boolean success = false;
 			
 			String s = request.getParameter("userName");
 			String b = request.getParameter("bookName");
 			String n = request.getParameter("reviewTxt");
-			String q = request.getParameter("output");
+			String q = request.getParameter("Rating");
 			String d = LocalDateTime.now().toString();
 			
 			try {
@@ -64,11 +65,13 @@ public class ReviewServlet extends HttpServlet {
 				ps.setString(5, d);
 				
 				int i = ps.executeUpdate();
-				
+				PrintWriter writer = response.getWriter();
 				if (i > 0){
-					PrintWriter writer = response.getWriter();
 					writer.println("<h1 id='reviewSuccessMessage'>" + "You have successfully posted a review!" +"</h1>" + "<br> <a href='index.jsp'>Click here to return back to the main page</a>");
 					writer.close();
+					}else {
+						writer.println("<h1>" + "An error occured please try again!" + "</h1>" + "<br> <a href='reviews.jsp'>Click here to try again</a>");
+						writer.close();
 					}
 				}
 			catch (Exception exception) {

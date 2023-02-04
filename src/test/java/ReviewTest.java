@@ -39,7 +39,6 @@ class ReviewTest {
 	@Test
 	void testGetReviews() {
 		List<Reviews> testWl = rw.getReviews();
-
 		Assert.assertEquals(testWl.size(),REVIEWS_SIZE);
 
 	}
@@ -47,24 +46,19 @@ class ReviewTest {
 	@Test
 	void testAddReview() {
 		List<Reviews> testWl = rw.getReviews();
-
 		Assert.assertEquals(testWl.size(), REVIEWS_SIZE);
-
 		rw.addReviews(r1);
 		Assert.assertEquals(testWl.size(), REVIEWS_SIZE + 1);
 	}
 	@Test
 	void testEditReview() {
 		List<Reviews> testWl = rw.getReviews();
-
 		Assert.assertEquals(testWl.size(), REVIEWS_SIZE);
-
 		rw.UpdateReviews(1,r1);
 	}
 	@Test
 	void testDeleteReview() {
 		List<Reviews> testWl = rw.getReviews();
-
 		Assert.assertEquals(testWl.size(), REVIEWS_SIZE + 1);
 		rw.deleteReviews(r1);
 		Assert.assertEquals(testWl.size(), REVIEWS_SIZE - 1 + 1);
