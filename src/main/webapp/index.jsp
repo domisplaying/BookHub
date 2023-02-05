@@ -14,7 +14,7 @@
 <body>
 	<%@include file="navbar.jsp" %>
 	<div class="container-fluid homeScreen">
-		<div class="title">Get started with BookHub!</div>
+		<div class="title">Welcome to BookHub!</div>
 		
 		<section class="home" id="home">
 		<div class="row">
