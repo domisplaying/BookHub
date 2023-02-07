@@ -11,9 +11,13 @@ Import it onto your preferred IDE
 Run it on your server
 
 ## Links used (localhost)
+
 [Tomcat server](http://localhost:8090/BookHub/)
+
 [phpMyAdmin](http://localhost/phpmyadmin/index.php?route=/database/structure&db=book_hub)
+
 [Jenkins](http://localhost:8082/)
+
 [sonarQube](http://localhost:9000/projects?sort=-analysis_date)
 
 ## Contributing
